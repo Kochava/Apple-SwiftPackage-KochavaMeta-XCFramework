@@ -7,7 +7,7 @@
 
 ## KochavaMeta
 
-The KochavaMeta framework is an SDK which improves measurement for apps that also integrate Meta's SDK, by sending Meta's App Events anonymous ID (anon_id) with the device's identifiers so Meta can match and deduplicate the events it receives from both.  It is an optional module which extends the KochavaMeasurement SDK.  For the Apple platform this includes support for iOS, macCatalyst, macOS, tvOS, visionOS, and watchOS.
+The KochavaMeta framework is an SDK which improves measurement for apps that also integrate Meta's SDK, by sending Meta's App Events anonymous ID with the device's identifiers so Meta can match and deduplicate the events it receives from both.  It is an optional module which extends the KochavaMeasurement SDK.  For the Apple platform this includes support for iOS, macCatalyst, macOS, tvOS, visionOS, and watchOS.
 
 <img src="https://storage.googleapis.com/kochava-web/2016/07/Kochava-horizontal-black-800x154.png" width="500" />
 
