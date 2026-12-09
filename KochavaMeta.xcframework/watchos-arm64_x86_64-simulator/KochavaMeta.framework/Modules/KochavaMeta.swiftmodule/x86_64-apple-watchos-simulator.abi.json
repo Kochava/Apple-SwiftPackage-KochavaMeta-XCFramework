@@ -1,0 +1,4478 @@
+{
+  "ABIRoot": {
+    "kind": "Root",
+    "name": "KochavaMeta",
+    "printedName": "KochavaMeta",
+    "children": [
+      {
+        "kind": "Import",
+        "name": "KochavaNetworking",
+        "printedName": "KochavaNetworking",
+        "declKind": "Import",
+        "moduleName": "KochavaMeta",
+        "declAttributes": [
+          "RawDocComment"
+        ]
+      },
+      {
+        "kind": "Var",
+        "name": "shared",
+        "printedName": "shared",
+        "children": [
+          {
+            "kind": "TypeNominal",
+            "name": "Product",
+            "printedName": "KochavaNetworking.Product",
+            "usr": "c:@M@KochavaNetworking@objc(cs)KochavaNetworking_Product"
+          }
+        ],
+        "declKind": "Var",
+        "usr": "s:11KochavaMeta6shared0A10Networking7ProductCvp",
+        "mangledName": "$s11KochavaMeta6shared0A10Networking7ProductCvp",
+        "moduleName": "KochavaMeta",
+        "declAttributes": [
+          "AccessControl",
+          "RawDocComment"
+        ],
+        "accessors": [
+          {
+            "kind": "Accessor",
+            "name": "Get",
+            "printedName": "Get()",
+            "children": [
+              {
+                "kind": "TypeNominal",
+                "name": "Product",
+                "printedName": "KochavaNetworking.Product",
+                "usr": "c:@M@KochavaNetworking@objc(cs)KochavaNetworking_Product"
+              }
+            ],
+            "declKind": "Accessor",
+            "usr": "s:11KochavaMeta6shared0A10Networking7ProductCvg",
+            "mangledName": "$s11KochavaMeta6shared0A10Networking7ProductCvg",
+            "moduleName": "KochavaMeta",
+            "accessorKind": "get"
+          }
+        ]
+      },
+      {
+        "kind": "Import",
+        "name": "UIKit",
+        "printedName": "UIKit",
+        "declKind": "Import",
+        "moduleName": "KochavaMeta"
+      },
+      {
+        "kind": "Import",
+        "name": "Foundation",
+        "printedName": "Foundation",
+        "declKind": "Import",
+        "moduleName": "KochavaMeta"
+      },
+      {
+        "kind": "Import",
+        "name": "OSLog",
+        "printedName": "OSLog",
+        "declKind": "Import",
+        "moduleName": "KochavaMeta"
+      },
+      {
+        "kind": "Import",
+        "name": "KochavaNetworking",
+        "printedName": "KochavaNetworking",
+        "declKind": "Import",
+        "moduleName": "KochavaMeta"
+      },
+      {
+        "kind": "Import",
+        "name": "Foundation",
+        "printedName": "Foundation",
+        "declKind": "Import",
+        "moduleName": "KochavaMeta",
+        "declAttributes": [
+          "RawDocComment"
+        ]
+      },
+      {
+        "kind": "Import",
+        "name": "KochavaNetworking",
+        "printedName": "KochavaNetworking",
+        "declKind": "Import",
+        "moduleName": "KochavaMeta"
+      },
+      {
+        "kind": "TypeDecl",
+        "name": "AppEvents",
+        "printedName": "AppEvents",
+        "children": [
+          {
+            "kind": "Var",
+            "name": "shared",
+            "printedName": "shared",
+            "children": [
+              {
+                "kind": "TypeNominal",
+                "name": "WeakStorage",
+                "printedName": "AnyObject?"
+              }
+            ],
+            "declKind": "Var",
+            "usr": "c:@M@KochavaMeta@objc(cs)KVAMetaAppEvents(cpy)shared",
+            "mangledName": "$s11KochavaMeta9AppEventsC6sharedyXlSgvpZ",
+            "moduleName": "KochavaMeta",
+            "static": true,
+            "declAttributes": [
+              "HasInitialValue",
+              "Final",
+              "HasStorage",
+              "ReferenceOwnership",
+              "AccessControl",
+              "ObjC",
+              "RawDocComment"
+            ],
+            "ownership": 1,
+            "hasStorage": true,
+            "accessors": [
+              {
+                "kind": "Accessor",
+                "name": "Get",
+                "printedName": "Get()",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "Optional",
+                    "printedName": "AnyObject?",
+                    "children": [
+                      {
+                        "kind": "TypeNominal",
+                        "name": "ProtocolComposition",
+                        "printedName": "AnyObject"
+                      }
+                    ],
+                    "usr": "s:Sq"
+                  }
+                ],
+                "declKind": "Accessor",
+                "usr": "c:@M@KochavaMeta@objc(cs)KVAMetaAppEvents(cm)shared",
+                "mangledName": "$s11KochavaMeta9AppEventsC6sharedyXlSgvgZ",
+                "moduleName": "KochavaMeta",
+                "static": true,
+                "implicit": true,
+                "declAttributes": [
+                  "Final",
+                  "ObjC"
+                ],
+                "accessorKind": "get"
+              },
+              {
+                "kind": "Accessor",
+                "name": "Set",
+                "printedName": "Set()",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "Void",
+                    "printedName": "()"
+                  },
+                  {
+                    "kind": "TypeNominal",
+                    "name": "Optional",
+                    "printedName": "AnyObject?",
+                    "children": [
+                      {
+                        "kind": "TypeNominal",
+                        "name": "ProtocolComposition",
+                        "printedName": "AnyObject"
+                      }
+                    ],
+                    "usr": "s:Sq"
+                  }
+                ],
+                "declKind": "Accessor",
+                "usr": "c:@M@KochavaMeta@objc(cs)KVAMetaAppEvents(cm)setShared:",
+                "mangledName": "$s11KochavaMeta9AppEventsC6sharedyXlSgvsZ",
+                "moduleName": "KochavaMeta",
+                "static": true,
+                "implicit": true,
+                "declAttributes": [
+                  "Final",
+                  "ObjC"
+                ],
+                "accessorKind": "set"
+              },
+              {
+                "kind": "Accessor",
+                "name": "Modify",
+                "printedName": "Modify()",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "Void",
+                    "printedName": "()"
+                  }
+                ],
+                "declKind": "Accessor",
+                "usr": "s:11KochavaMeta9AppEventsC6sharedyXlSgvMZ",
+                "mangledName": "$s11KochavaMeta9AppEventsC6sharedyXlSgvMZ",
+                "moduleName": "KochavaMeta",
+                "static": true,
+                "implicit": true,
+                "declAttributes": [
+                  "Final"
+                ],
+                "accessorKind": "_modify"
+              }
+            ]
+          },
+          {
+            "kind": "Var",
+            "name": "type_kochava",
+            "printedName": "type_kochava",
+            "children": [
+              {
+                "kind": "TypeNominal",
+                "name": "Kochava_Type",
+                "printedName": "KochavaNetworking.Kochava_Type",
+                "usr": "s:17KochavaNetworking0A5_TypeC"
+              }
+            ],
+            "declKind": "Var",
+            "usr": "s:11KochavaMeta9AppEventsC12type_kochava0A10Networking0A5_TypeCvpZ",
+            "mangledName": "$s11KochavaMeta9AppEventsC12type_kochava0A10Networking0A5_TypeCvpZ",
+            "moduleName": "KochavaMeta",
+            "static": true,
+            "declAttributes": [
+              "HasInitialValue",
+              "Final",
+              "HasStorage",
+              "AccessControl",
+              "RawDocComment"
+            ],
+            "isLet": true,
+            "hasStorage": true,
+            "accessors": [
+              {
+                "kind": "Accessor",
+                "name": "Get",
+                "printedName": "Get()",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "Kochava_Type",
+                    "printedName": "KochavaNetworking.Kochava_Type",
+                    "usr": "s:17KochavaNetworking0A5_TypeC"
+                  }
+                ],
+                "declKind": "Accessor",
+                "usr": "s:11KochavaMeta9AppEventsC12type_kochava0A10Networking0A5_TypeCvgZ",
+                "mangledName": "$s11KochavaMeta9AppEventsC12type_kochava0A10Networking0A5_TypeCvgZ",
+                "moduleName": "KochavaMeta",
+                "static": true,
+                "implicit": true,
+                "declAttributes": [
+                  "Final"
+                ],
+                "accessorKind": "get"
+              }
+            ]
+          },
+          {
+            "kind": "Constructor",
+            "name": "init",
+            "printedName": "init()",
+            "children": [
+              {
+                "kind": "TypeNominal",
+                "name": "AppEvents",
+                "printedName": "KochavaMeta.AppEvents",
+                "usr": "c:@M@KochavaMeta@objc(cs)KVAMetaAppEvents"
+              }
+            ],
+            "declKind": "Constructor",
+            "usr": "c:@M@KochavaMeta@objc(cs)KVAMetaAppEvents(im)init",
+            "mangledName": "$s11KochavaMeta9AppEventsCACycfc",
+            "moduleName": "KochavaMeta",
+            "overriding": true,
+            "implicit": true,
+            "objc_name": "init",
+            "declAttributes": [
+              "Dynamic",
+              "ObjC",
+              "Override"
+            ],
+            "init_kind": "Designated"
+          }
+        ],
+        "declKind": "Class",
+        "usr": "c:@M@KochavaMeta@objc(cs)KVAMetaAppEvents",
+        "mangledName": "$s11KochavaMeta9AppEventsC",
+        "moduleName": "KochavaMeta",
+        "objc_name": "KVAMetaAppEvents",
+        "declAttributes": [
+          "Final",
+          "AccessControl",
+          "ObjC",
+          "RawDocComment"
+        ],
+        "superclassUsr": "c:objc(cs)NSObject",
+        "inheritsConvenienceInitializers": true,
+        "superclassNames": [
+          "ObjectiveC.NSObject"
+        ],
+        "conformances": [
+          {
+            "kind": "Conformance",
+            "name": "Typed",
+            "printedName": "Typed",
+            "usr": "s:17KochavaNetworking5TypedP",
+            "mangledName": "$s17KochavaNetworking5TypedP"
+          },
+          {
+            "kind": "Conformance",
+            "name": "Copyable",
+            "printedName": "Copyable",
+            "usr": "s:s8CopyableP",
+            "mangledName": "$ss8CopyableP"
+          },
+          {
+            "kind": "Conformance",
+            "name": "Escapable",
+            "printedName": "Escapable",
+            "usr": "s:s9EscapableP",
+            "mangledName": "$ss9EscapableP"
+          },
+          {
+            "kind": "Conformance",
+            "name": "Equatable",
+            "printedName": "Equatable",
+            "usr": "s:SQ",
+            "mangledName": "$sSQ"
+          },
+          {
+            "kind": "Conformance",
+            "name": "Hashable",
+            "printedName": "Hashable",
+            "usr": "s:SH",
+            "mangledName": "$sSH"
+          },
+          {
+            "kind": "Conformance",
+            "name": "CVarArg",
+            "printedName": "CVarArg",
+            "usr": "s:s7CVarArgP",
+            "mangledName": "$ss7CVarArgP"
+          },
+          {
+            "kind": "Conformance",
+            "name": "_KeyValueCodingAndObservingPublishing",
+            "printedName": "_KeyValueCodingAndObservingPublishing",
+            "usr": "s:10Foundation37_KeyValueCodingAndObservingPublishingP",
+            "mangledName": "$s10Foundation37_KeyValueCodingAndObservingPublishingP"
+          },
+          {
+            "kind": "Conformance",
+            "name": "_KeyValueCodingAndObserving",
+            "printedName": "_KeyValueCodingAndObserving",
+            "usr": "s:10Foundation27_KeyValueCodingAndObservingP",
+            "mangledName": "$s10Foundation27_KeyValueCodingAndObservingP"
+          },
+          {
+            "kind": "Conformance",
+            "name": "CustomStringConvertible",
+            "printedName": "CustomStringConvertible",
+            "usr": "s:s23CustomStringConvertibleP",
+            "mangledName": "$ss23CustomStringConvertibleP"
+          },
+          {
+            "kind": "Conformance",
+            "name": "CustomDebugStringConvertible",
+            "printedName": "CustomDebugStringConvertible",
+            "usr": "s:s28CustomDebugStringConvertibleP",
+            "mangledName": "$ss28CustomDebugStringConvertibleP"
+          }
+        ]
+      },
+      {
+        "kind": "Import",
+        "name": "Foundation",
+        "printedName": "Foundation",
+        "declKind": "Import",
+        "moduleName": "KochavaMeta",
+        "declAttributes": [
+          "RawDocComment"
+        ]
+      },
+      {
+        "kind": "Import",
+        "name": "OSLog",
+        "printedName": "OSLog",
+        "declKind": "Import",
+        "moduleName": "KochavaMeta"
+      },
+      {
+        "kind": "Import",
+        "name": "KochavaNetworking",
+        "printedName": "KochavaNetworking",
+        "declKind": "Import",
+        "moduleName": "KochavaMeta"
+      },
+      {
+        "kind": "TypeDecl",
+        "name": "Meta",
+        "printedName": "Meta",
+        "children": [
+          {
+            "kind": "Var",
+            "name": "shared",
+            "printedName": "shared",
+            "children": [
+              {
+                "kind": "TypeNominal",
+                "name": "Meta",
+                "printedName": "KochavaMeta.Meta",
+                "usr": "c:@M@KochavaMeta@objc(cs)KVAMeta"
+              }
+            ],
+            "declKind": "Var",
+            "usr": "c:@M@KochavaMeta@objc(cs)KVAMeta(cpy)shared",
+            "mangledName": "$s11KochavaMeta0B0C6sharedACvpZ",
+            "moduleName": "KochavaMeta",
+            "static": true,
+            "declAttributes": [
+              "Final",
+              "AccessControl",
+              "ObjC",
+              "RawDocComment"
+            ],
+            "accessors": [
+              {
+                "kind": "Accessor",
+                "name": "Get",
+                "printedName": "Get()",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "Meta",
+                    "printedName": "KochavaMeta.Meta",
+                    "usr": "c:@M@KochavaMeta@objc(cs)KVAMeta"
+                  }
+                ],
+                "declKind": "Accessor",
+                "usr": "c:@M@KochavaMeta@objc(cs)KVAMeta(cm)shared",
+                "mangledName": "$s11KochavaMeta0B0C6sharedACvgZ",
+                "moduleName": "KochavaMeta",
+                "static": true,
+                "declAttributes": [
+                  "Final",
+                  "ObjC"
+                ],
+                "accessorKind": "get"
+              }
+            ]
+          },
+          {
+            "kind": "Var",
+            "name": "shared_optional",
+            "printedName": "shared_optional",
+            "children": [
+              {
+                "kind": "TypeNominal",
+                "name": "Optional",
+                "printedName": "KochavaMeta.Meta?",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "Meta",
+                    "printedName": "KochavaMeta.Meta",
+                    "usr": "c:@M@KochavaMeta@objc(cs)KVAMeta"
+                  }
+                ],
+                "usr": "s:Sq"
+              }
+            ],
+            "declKind": "Var",
+            "usr": "c:@M@KochavaMeta@objc(cs)KVAMeta(cpy)shared_optional",
+            "mangledName": "$s11KochavaMeta0B0C15shared_optionalACSgvpZ",
+            "moduleName": "KochavaMeta",
+            "static": true,
+            "declAttributes": [
+              "Final",
+              "AccessControl",
+              "ObjC",
+              "RawDocComment"
+            ],
+            "accessors": [
+              {
+                "kind": "Accessor",
+                "name": "Get",
+                "printedName": "Get()",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "Optional",
+                    "printedName": "KochavaMeta.Meta?",
+                    "children": [
+                      {
+                        "kind": "TypeNominal",
+                        "name": "Meta",
+                        "printedName": "KochavaMeta.Meta",
+                        "usr": "c:@M@KochavaMeta@objc(cs)KVAMeta"
+                      }
+                    ],
+                    "usr": "s:Sq"
+                  }
+                ],
+                "declKind": "Accessor",
+                "usr": "c:@M@KochavaMeta@objc(cs)KVAMeta(cm)shared_optional",
+                "mangledName": "$s11KochavaMeta0B0C15shared_optionalACSgvgZ",
+                "moduleName": "KochavaMeta",
+                "static": true,
+                "declAttributes": [
+                  "Final",
+                  "ObjC"
+                ],
+                "accessorKind": "get"
+              }
+            ]
+          },
+          {
+            "kind": "Var",
+            "name": "sharedInstance",
+            "printedName": "sharedInstance",
+            "children": [
+              {
+                "kind": "TypeNominal",
+                "name": "ProtocolComposition",
+                "printedName": "Any"
+              }
+            ],
+            "declKind": "Var",
+            "usr": "c:@M@KochavaMeta@objc(cs)KVAMeta(cpy)sharedInstance",
+            "mangledName": "$s11KochavaMeta0B0C14sharedInstanceypvpZ",
+            "moduleName": "KochavaMeta",
+            "static": true,
+            "declAttributes": [
+              "Final",
+              "AccessControl",
+              "ObjC",
+              "RawDocComment"
+            ],
+            "accessors": [
+              {
+                "kind": "Accessor",
+                "name": "Get",
+                "printedName": "Get()",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "ProtocolComposition",
+                    "printedName": "Any"
+                  }
+                ],
+                "declKind": "Accessor",
+                "usr": "c:@M@KochavaMeta@objc(cs)KVAMeta(cm)sharedInstance",
+                "mangledName": "$s11KochavaMeta0B0C14sharedInstanceypvgZ",
+                "moduleName": "KochavaMeta",
+                "static": true,
+                "declAttributes": [
+                  "Final",
+                  "ObjC"
+                ],
+                "accessorKind": "get"
+              }
+            ]
+          },
+          {
+            "kind": "Constructor",
+            "name": "init",
+            "printedName": "init(storageIdentifier:)",
+            "children": [
+              {
+                "kind": "TypeNominal",
+                "name": "Meta",
+                "printedName": "KochavaMeta.Meta",
+                "usr": "c:@M@KochavaMeta@objc(cs)KVAMeta"
+              },
+              {
+                "kind": "TypeNominal",
+                "name": "Optional",
+                "printedName": "Swift.String?",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "String",
+                    "printedName": "Swift.String",
+                    "usr": "s:SS"
+                  }
+                ],
+                "hasDefaultArg": true,
+                "usr": "s:Sq"
+              }
+            ],
+            "declKind": "Constructor",
+            "usr": "c:@M@KochavaMeta@objc(cs)KVAMeta(im)initWithStorageIdentifier:",
+            "mangledName": "$s11KochavaMeta0B0C17storageIdentifierACSSSg_tcfc",
+            "moduleName": "KochavaMeta",
+            "objc_name": "initWithStorageIdentifier:",
+            "declAttributes": [
+              "Convenience",
+              "AccessControl",
+              "ObjC",
+              "RawDocComment"
+            ],
+            "init_kind": "Convenience"
+          },
+          {
+            "kind": "Function",
+            "name": "from",
+            "printedName": "from(_:)",
+            "children": [
+              {
+                "kind": "TypeNominal",
+                "name": "Optional",
+                "printedName": "Self?",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "DynamicSelf",
+                    "printedName": "Self"
+                  }
+                ],
+                "usr": "s:Sq"
+              },
+              {
+                "kind": "TypeNominal",
+                "name": "Optional",
+                "printedName": "Any?",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "ProtocolComposition",
+                    "printedName": "Any"
+                  }
+                ],
+                "usr": "s:Sq"
+              }
+            ],
+            "declKind": "Func",
+            "usr": "s:11KochavaMeta0B0C4fromyACXDSgypSgFZ",
+            "mangledName": "$s11KochavaMeta0B0C4fromyACXDSgypSgFZ",
+            "moduleName": "KochavaMeta",
+            "static": true,
+            "declAttributes": [
+              "Final",
+              "AccessControl",
+              "RawDocComment"
+            ],
+            "funcSelfKind": "NonMutating"
+          },
+          {
+            "kind": "Function",
+            "name": "from",
+            "printedName": "from(_:initializedObject:)",
+            "children": [
+              {
+                "kind": "TypeNominal",
+                "name": "Optional",
+                "printedName": "Self?",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "DynamicSelf",
+                    "printedName": "Self"
+                  }
+                ],
+                "usr": "s:Sq"
+              },
+              {
+                "kind": "TypeNominal",
+                "name": "Optional",
+                "printedName": "Any?",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "ProtocolComposition",
+                    "printedName": "Any"
+                  }
+                ],
+                "usr": "s:Sq"
+              },
+              {
+                "kind": "TypeNominal",
+                "name": "Optional",
+                "printedName": "Any?",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "ProtocolComposition",
+                    "printedName": "Any"
+                  }
+                ],
+                "usr": "s:Sq"
+              }
+            ],
+            "declKind": "Func",
+            "usr": "s:11KochavaMeta0B0C4from_17initializedObjectACXDSgypSg_AGtFZ",
+            "mangledName": "$s11KochavaMeta0B0C4from_17initializedObjectACXDSgypSg_AGtFZ",
+            "moduleName": "KochavaMeta",
+            "static": true,
+            "declAttributes": [
+              "Final",
+              "AccessControl",
+              "DiscardableResult",
+              "RawDocComment"
+            ],
+            "funcSelfKind": "NonMutating"
+          },
+          {
+            "kind": "Function",
+            "name": "to",
+            "printedName": "to(context:)",
+            "children": [
+              {
+                "kind": "TypeNominal",
+                "name": "Optional",
+                "printedName": "Any?",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "ProtocolComposition",
+                    "printedName": "Any"
+                  }
+                ],
+                "usr": "s:Sq"
+              },
+              {
+                "kind": "TypeNominal",
+                "name": "Optional",
+                "printedName": "KochavaNetworking.Context?",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "Context",
+                    "printedName": "KochavaNetworking.Context",
+                    "usr": "c:@M@KochavaNetworking@objc(cs)KVAContext"
+                  }
+                ],
+                "usr": "s:Sq"
+              }
+            ],
+            "declKind": "Func",
+            "usr": "s:11KochavaMeta0B0C2to7contextypSg0A10Networking7ContextCSg_tF",
+            "mangledName": "$s11KochavaMeta0B0C2to7contextypSg0A10Networking7ContextCSg_tF",
+            "moduleName": "KochavaMeta",
+            "declAttributes": [
+              "Final",
+              "AccessControl",
+              "RawDocComment"
+            ],
+            "funcSelfKind": "NonMutating"
+          },
+          {
+            "kind": "Function",
+            "name": "configure",
+            "printedName": "configure(with:context:)",
+            "children": [
+              {
+                "kind": "TypeNominal",
+                "name": "Void",
+                "printedName": "()"
+              },
+              {
+                "kind": "TypeNominal",
+                "name": "Optional",
+                "printedName": "Any?",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "ProtocolComposition",
+                    "printedName": "Any"
+                  }
+                ],
+                "usr": "s:Sq"
+              },
+              {
+                "kind": "TypeNominal",
+                "name": "Optional",
+                "printedName": "KochavaNetworking.Context?",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "Context",
+                    "printedName": "KochavaNetworking.Context",
+                    "usr": "c:@M@KochavaNetworking@objc(cs)KVAContext"
+                  }
+                ],
+                "usr": "s:Sq"
+              }
+            ],
+            "declKind": "Func",
+            "usr": "c:@M@KochavaMeta@objc(cs)KVAMeta(im)configureWith:context:",
+            "mangledName": "$s11KochavaMeta0B0C9configure4with7contextyypSg_0A10Networking7ContextCSgtF",
+            "moduleName": "KochavaMeta",
+            "objc_name": "configureWith:context:",
+            "declAttributes": [
+              "Final",
+              "AccessControl",
+              "ObjC",
+              "RawDocComment"
+            ],
+            "funcSelfKind": "NonMutating"
+          },
+          {
+            "kind": "Function",
+            "name": "configure",
+            "printedName": "configure(with:context:logMessagePrintBool:asyncBool:)",
+            "children": [
+              {
+                "kind": "TypeNominal",
+                "name": "Void",
+                "printedName": "()"
+              },
+              {
+                "kind": "TypeNominal",
+                "name": "Optional",
+                "printedName": "Any?",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "ProtocolComposition",
+                    "printedName": "Any"
+                  }
+                ],
+                "usr": "s:Sq"
+              },
+              {
+                "kind": "TypeNominal",
+                "name": "Optional",
+                "printedName": "KochavaNetworking.Context?",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "Context",
+                    "printedName": "KochavaNetworking.Context",
+                    "usr": "c:@M@KochavaNetworking@objc(cs)KVAContext"
+                  }
+                ],
+                "usr": "s:Sq"
+              },
+              {
+                "kind": "TypeNominal",
+                "name": "Bool",
+                "printedName": "Swift.Bool",
+                "usr": "s:Sb"
+              },
+              {
+                "kind": "TypeNominal",
+                "name": "Bool",
+                "printedName": "Swift.Bool",
+                "usr": "s:Sb"
+              }
+            ],
+            "declKind": "Func",
+            "usr": "c:@M@KochavaMeta@objc(cs)KVAMeta(im)configureWith:context:logMessagePrintBool:asyncBool:",
+            "mangledName": "$s11KochavaMeta0B0C9configure4with7context19logMessagePrintBool05asyncI0yypSg_0A10Networking7ContextCSgS2btF",
+            "moduleName": "KochavaMeta",
+            "objc_name": "configureWith:context:logMessagePrintBool:asyncBool:",
+            "declAttributes": [
+              "Final",
+              "AccessControl",
+              "ObjC",
+              "RawDocComment"
+            ],
+            "funcSelfKind": "NonMutating"
+          },
+          {
+            "kind": "Function",
+            "name": "start",
+            "printedName": "start()",
+            "children": [
+              {
+                "kind": "TypeNominal",
+                "name": "Void",
+                "printedName": "()"
+              }
+            ],
+            "declKind": "Func",
+            "usr": "c:@M@KochavaMeta@objc(cs)KVAMeta(im)start",
+            "mangledName": "$s11KochavaMeta0B0C5startyyF",
+            "moduleName": "KochavaMeta",
+            "declAttributes": [
+              "Final",
+              "AccessControl",
+              "ObjC",
+              "RawDocComment"
+            ],
+            "funcSelfKind": "NonMutating"
+          },
+          {
+            "kind": "Function",
+            "name": "start",
+            "printedName": "start(logMessagePrintBool:asyncBool:)",
+            "children": [
+              {
+                "kind": "TypeNominal",
+                "name": "Void",
+                "printedName": "()"
+              },
+              {
+                "kind": "TypeNominal",
+                "name": "Bool",
+                "printedName": "Swift.Bool",
+                "usr": "s:Sb"
+              },
+              {
+                "kind": "TypeNominal",
+                "name": "Bool",
+                "printedName": "Swift.Bool",
+                "usr": "s:Sb"
+              }
+            ],
+            "declKind": "Func",
+            "usr": "c:@M@KochavaMeta@objc(cs)KVAMeta(im)startWithLogMessagePrintBool:asyncBool:",
+            "mangledName": "$s11KochavaMeta0B0C5start19logMessagePrintBool05asyncG0ySb_SbtF",
+            "moduleName": "KochavaMeta",
+            "objc_name": "startWithLogMessagePrintBool:asyncBool:",
+            "declAttributes": [
+              "Final",
+              "AccessControl",
+              "ObjC",
+              "RawDocComment"
+            ],
+            "funcSelfKind": "NonMutating"
+          },
+          {
+            "kind": "Function",
+            "name": "stop",
+            "printedName": "stop()",
+            "children": [
+              {
+                "kind": "TypeNominal",
+                "name": "Void",
+                "printedName": "()"
+              }
+            ],
+            "declKind": "Func",
+            "usr": "c:@M@KochavaMeta@objc(cs)KVAMeta(im)stop",
+            "mangledName": "$s11KochavaMeta0B0C4stopyyF",
+            "moduleName": "KochavaMeta",
+            "declAttributes": [
+              "Final",
+              "AccessControl",
+              "ObjC",
+              "RawDocComment"
+            ],
+            "funcSelfKind": "NonMutating"
+          },
+          {
+            "kind": "Function",
+            "name": "stop",
+            "printedName": "stop(logMessagePrintBool:asyncBool:)",
+            "children": [
+              {
+                "kind": "TypeNominal",
+                "name": "Void",
+                "printedName": "()"
+              },
+              {
+                "kind": "TypeNominal",
+                "name": "Bool",
+                "printedName": "Swift.Bool",
+                "usr": "s:Sb"
+              },
+              {
+                "kind": "TypeNominal",
+                "name": "Bool",
+                "printedName": "Swift.Bool",
+                "usr": "s:Sb"
+              }
+            ],
+            "declKind": "Func",
+            "usr": "c:@M@KochavaMeta@objc(cs)KVAMeta(im)stopWithLogMessagePrintBool:asyncBool:",
+            "mangledName": "$s11KochavaMeta0B0C4stop19logMessagePrintBool05asyncG0ySb_SbtF",
+            "moduleName": "KochavaMeta",
+            "objc_name": "stopWithLogMessagePrintBool:asyncBool:",
+            "declAttributes": [
+              "Final",
+              "AccessControl",
+              "ObjC",
+              "RawDocComment"
+            ],
+            "funcSelfKind": "NonMutating"
+          },
+          {
+            "kind": "Var",
+            "name": "logger",
+            "printedName": "logger",
+            "children": [
+              {
+                "kind": "TypeNominal",
+                "name": "Logger",
+                "printedName": "os.Logger",
+                "usr": "s:2os6LoggerV"
+              }
+            ],
+            "declKind": "Var",
+            "usr": "s:11KochavaMeta0B0C6logger2os6LoggerVvpZ",
+            "mangledName": "$s11KochavaMeta0B0C6logger2os6LoggerVvpZ",
+            "moduleName": "KochavaMeta",
+            "static": true,
+            "declAttributes": [
+              "HasInitialValue",
+              "Final",
+              "HasStorage",
+              "AccessControl",
+              "RawDocComment"
+            ],
+            "isLet": true,
+            "hasStorage": true,
+            "accessors": [
+              {
+                "kind": "Accessor",
+                "name": "Get",
+                "printedName": "Get()",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "Logger",
+                    "printedName": "os.Logger",
+                    "usr": "s:2os6LoggerV"
+                  }
+                ],
+                "declKind": "Accessor",
+                "usr": "s:11KochavaMeta0B0C6logger2os6LoggerVvgZ",
+                "mangledName": "$s11KochavaMeta0B0C6logger2os6LoggerVvgZ",
+                "moduleName": "KochavaMeta",
+                "static": true,
+                "implicit": true,
+                "declAttributes": [
+                  "Final"
+                ],
+                "accessorKind": "get"
+              }
+            ]
+          },
+          {
+            "kind": "Function",
+            "name": "key",
+            "printedName": "key(context:)",
+            "children": [
+              {
+                "kind": "TypeNominal",
+                "name": "Optional",
+                "printedName": "Swift.AnyHashable?",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "AnyHashable",
+                    "printedName": "Swift.AnyHashable",
+                    "usr": "s:s11AnyHashableV"
+                  }
+                ],
+                "usr": "s:Sq"
+              },
+              {
+                "kind": "TypeNominal",
+                "name": "Optional",
+                "printedName": "KochavaNetworking.Context?",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "Context",
+                    "printedName": "KochavaNetworking.Context",
+                    "usr": "c:@M@KochavaNetworking@objc(cs)KVAContext"
+                  }
+                ],
+                "usr": "s:Sq"
+              }
+            ],
+            "declKind": "Func",
+            "usr": "s:11KochavaMeta0B0C3key7contexts11AnyHashableVSg0A10Networking7ContextCSg_tF",
+            "mangledName": "$s11KochavaMeta0B0C3key7contexts11AnyHashableVSg0A10Networking7ContextCSg_tF",
+            "moduleName": "KochavaMeta",
+            "declAttributes": [
+              "Final",
+              "AccessControl",
+              "RawDocComment"
+            ],
+            "funcSelfKind": "NonMutating"
+          },
+          {
+            "kind": "Var",
+            "name": "description",
+            "printedName": "description",
+            "children": [
+              {
+                "kind": "TypeNominal",
+                "name": "String",
+                "printedName": "Swift.String",
+                "usr": "s:SS"
+              }
+            ],
+            "declKind": "Var",
+            "usr": "c:@M@KochavaMeta@objc(cs)KVAMeta(py)description",
+            "mangledName": "$s11KochavaMeta0B0C11descriptionSSvp",
+            "moduleName": "KochavaMeta",
+            "overriding": true,
+            "objc_name": "description",
+            "declAttributes": [
+              "Final",
+              "ObjC",
+              "Override",
+              "AccessControl",
+              "RawDocComment"
+            ],
+            "accessors": [
+              {
+                "kind": "Accessor",
+                "name": "Get",
+                "printedName": "Get()",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "String",
+                    "printedName": "Swift.String",
+                    "usr": "s:SS"
+                  }
+                ],
+                "declKind": "Accessor",
+                "usr": "c:@M@KochavaMeta@objc(cs)KVAMeta(im)description",
+                "mangledName": "$s11KochavaMeta0B0C11descriptionSSvg",
+                "moduleName": "KochavaMeta",
+                "overriding": true,
+                "objc_name": "description",
+                "declAttributes": [
+                  "Final",
+                  "ObjC"
+                ],
+                "accessorKind": "get"
+              }
+            ]
+          },
+          {
+            "kind": "Var",
+            "name": "type_kochava",
+            "printedName": "type_kochava",
+            "children": [
+              {
+                "kind": "TypeNominal",
+                "name": "Kochava_Type",
+                "printedName": "KochavaNetworking.Kochava_Type",
+                "usr": "s:17KochavaNetworking0A5_TypeC"
+              }
+            ],
+            "declKind": "Var",
+            "usr": "s:11KochavaMeta0B0C12type_kochava0A10Networking0A5_TypeCvpZ",
+            "mangledName": "$s11KochavaMeta0B0C12type_kochava0A10Networking0A5_TypeCvpZ",
+            "moduleName": "KochavaMeta",
+            "static": true,
+            "declAttributes": [
+              "HasInitialValue",
+              "Final",
+              "HasStorage",
+              "AccessControl",
+              "RawDocComment"
+            ],
+            "isLet": true,
+            "hasStorage": true,
+            "accessors": [
+              {
+                "kind": "Accessor",
+                "name": "Get",
+                "printedName": "Get()",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "Kochava_Type",
+                    "printedName": "KochavaNetworking.Kochava_Type",
+                    "usr": "s:17KochavaNetworking0A5_TypeC"
+                  }
+                ],
+                "declKind": "Accessor",
+                "usr": "s:11KochavaMeta0B0C12type_kochava0A10Networking0A5_TypeCvgZ",
+                "mangledName": "$s11KochavaMeta0B0C12type_kochava0A10Networking0A5_TypeCvgZ",
+                "moduleName": "KochavaMeta",
+                "static": true,
+                "implicit": true,
+                "declAttributes": [
+                  "Final"
+                ],
+                "accessorKind": "get"
+              }
+            ]
+          },
+          {
+            "kind": "Var",
+            "name": "execution",
+            "printedName": "execution",
+            "children": [
+              {
+                "kind": "TypeNominal",
+                "name": "Execution",
+                "printedName": "KochavaNetworking.Execution",
+                "usr": "s:17KochavaNetworking9ExecutionC"
+              }
+            ],
+            "declKind": "Var",
+            "usr": "s:11KochavaMeta0B0C9execution0A10Networking9ExecutionCvp",
+            "mangledName": "$s11KochavaMeta0B0C9execution0A10Networking9ExecutionCvp",
+            "moduleName": "KochavaMeta",
+            "declAttributes": [
+              "Final",
+              "Lazy",
+              "SetterAccess",
+              "AccessControl",
+              "RawDocComment"
+            ],
+            "accessors": [
+              {
+                "kind": "Accessor",
+                "name": "Get",
+                "printedName": "Get()",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "Execution",
+                    "printedName": "KochavaNetworking.Execution",
+                    "usr": "s:17KochavaNetworking9ExecutionC"
+                  }
+                ],
+                "declKind": "Accessor",
+                "usr": "s:11KochavaMeta0B0C9execution0A10Networking9ExecutionCvg",
+                "mangledName": "$s11KochavaMeta0B0C9execution0A10Networking9ExecutionCvg",
+                "moduleName": "KochavaMeta",
+                "implicit": true,
+                "declAttributes": [
+                  "Final"
+                ],
+                "accessorKind": "get"
+              }
+            ]
+          },
+          {
+            "kind": "Function",
+            "name": "invalidate",
+            "printedName": "invalidate()",
+            "children": [
+              {
+                "kind": "TypeNominal",
+                "name": "Void",
+                "printedName": "()"
+              }
+            ],
+            "declKind": "Func",
+            "usr": "c:@M@KochavaMeta@objc(cs)KVAMeta(im)invalidate",
+            "mangledName": "$s11KochavaMeta0B0C10invalidateyyF",
+            "moduleName": "KochavaMeta",
+            "declAttributes": [
+              "Final",
+              "AccessControl",
+              "ObjC",
+              "RawDocComment"
+            ],
+            "funcSelfKind": "NonMutating"
+          },
+          {
+            "kind": "Function",
+            "name": "invalidate",
+            "printedName": "invalidate(logMessagePrintBool:asyncBool:)",
+            "children": [
+              {
+                "kind": "TypeNominal",
+                "name": "Void",
+                "printedName": "()"
+              },
+              {
+                "kind": "TypeNominal",
+                "name": "Bool",
+                "printedName": "Swift.Bool",
+                "usr": "s:Sb"
+              },
+              {
+                "kind": "TypeNominal",
+                "name": "Bool",
+                "printedName": "Swift.Bool",
+                "usr": "s:Sb"
+              }
+            ],
+            "declKind": "Func",
+            "usr": "c:@M@KochavaMeta@objc(cs)KVAMeta(im)invalidateWithLogMessagePrintBool:asyncBool:",
+            "mangledName": "$s11KochavaMeta0B0C10invalidate19logMessagePrintBool05asyncG0ySb_SbtF",
+            "moduleName": "KochavaMeta",
+            "objc_name": "invalidateWithLogMessagePrintBool:asyncBool:",
+            "declAttributes": [
+              "Final",
+              "AccessControl",
+              "ObjC",
+              "RawDocComment"
+            ],
+            "funcSelfKind": "NonMutating"
+          },
+          {
+            "kind": "Var",
+            "name": "datapoints",
+            "printedName": "datapoints",
+            "children": [
+              {
+                "kind": "TypeNominal",
+                "name": "Datapoints",
+                "printedName": "KochavaMeta.Meta.Datapoints",
+                "usr": "s:11KochavaMeta0B0C10DatapointsC"
+              }
+            ],
+            "declKind": "Var",
+            "usr": "s:11KochavaMeta0B0C10datapointsAC10DatapointsCvp",
+            "mangledName": "$s11KochavaMeta0B0C10datapointsAC10DatapointsCvp",
+            "moduleName": "KochavaMeta",
+            "declAttributes": [
+              "Final",
+              "Lazy",
+              "SetterAccess",
+              "AccessControl",
+              "RawDocComment"
+            ],
+            "accessors": [
+              {
+                "kind": "Accessor",
+                "name": "Get",
+                "printedName": "Get()",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "Datapoints",
+                    "printedName": "KochavaMeta.Meta.Datapoints",
+                    "usr": "s:11KochavaMeta0B0C10DatapointsC"
+                  }
+                ],
+                "declKind": "Accessor",
+                "usr": "s:11KochavaMeta0B0C10datapointsAC10DatapointsCvg",
+                "mangledName": "$s11KochavaMeta0B0C10datapointsAC10DatapointsCvg",
+                "moduleName": "KochavaMeta",
+                "implicit": true,
+                "declAttributes": [
+                  "Final"
+                ],
+                "accessorKind": "get"
+              }
+            ]
+          },
+          {
+            "kind": "Var",
+            "name": "general",
+            "printedName": "general",
+            "children": [
+              {
+                "kind": "TypeNominal",
+                "name": "General",
+                "printedName": "KochavaMeta.Meta.General",
+                "usr": "s:11KochavaMeta0B0C7GeneralC"
+              }
+            ],
+            "declKind": "Var",
+            "usr": "c:@M@KochavaMeta@objc(cs)KVAMeta(py)general",
+            "mangledName": "$s11KochavaMeta0B0C7generalAC7GeneralCvp",
+            "moduleName": "KochavaMeta",
+            "declAttributes": [
+              "Final",
+              "Lazy",
+              "SetterAccess",
+              "AccessControl",
+              "ObjC",
+              "RawDocComment"
+            ],
+            "accessors": [
+              {
+                "kind": "Accessor",
+                "name": "Get",
+                "printedName": "Get()",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "General",
+                    "printedName": "KochavaMeta.Meta.General",
+                    "usr": "s:11KochavaMeta0B0C7GeneralC"
+                  }
+                ],
+                "declKind": "Accessor",
+                "usr": "c:@M@KochavaMeta@objc(cs)KVAMeta(im)general",
+                "mangledName": "$s11KochavaMeta0B0C7generalAC7GeneralCvg",
+                "moduleName": "KochavaMeta",
+                "implicit": true,
+                "declAttributes": [
+                  "Final",
+                  "ObjC"
+                ],
+                "accessorKind": "get"
+              }
+            ]
+          },
+          {
+            "kind": "Var",
+            "name": "networking",
+            "printedName": "networking",
+            "children": [
+              {
+                "kind": "TypeNominal",
+                "name": "Networking",
+                "printedName": "KochavaNetworking.Networking",
+                "usr": "c:@M@KochavaNetworking@objc(cs)KVANetworking"
+              }
+            ],
+            "declKind": "Var",
+            "usr": "c:@M@KochavaMeta@objc(cs)KVAMeta(py)networking",
+            "mangledName": "$s11KochavaMeta0B0C10networking0A10Networking0D0Cvp",
+            "moduleName": "KochavaMeta",
+            "declAttributes": [
+              "Final",
+              "Lazy",
+              "SetterAccess",
+              "AccessControl",
+              "ObjC",
+              "RawDocComment"
+            ],
+            "accessors": [
+              {
+                "kind": "Accessor",
+                "name": "Get",
+                "printedName": "Get()",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "Networking",
+                    "printedName": "KochavaNetworking.Networking",
+                    "usr": "c:@M@KochavaNetworking@objc(cs)KVANetworking"
+                  }
+                ],
+                "declKind": "Accessor",
+                "usr": "c:@M@KochavaMeta@objc(cs)KVAMeta(im)networking",
+                "mangledName": "$s11KochavaMeta0B0C10networking0A10Networking0D0Cvg",
+                "moduleName": "KochavaMeta",
+                "implicit": true,
+                "declAttributes": [
+                  "Final",
+                  "ObjC"
+                ],
+                "accessorKind": "get"
+              }
+            ]
+          },
+          {
+            "kind": "Var",
+            "name": "sharedNetworkingLinkAutomaticallyBool",
+            "printedName": "sharedNetworkingLinkAutomaticallyBool",
+            "children": [
+              {
+                "kind": "TypeNominal",
+                "name": "Bool",
+                "printedName": "Swift.Bool",
+                "usr": "s:Sb"
+              }
+            ],
+            "declKind": "Var",
+            "usr": "c:@M@KochavaMeta@objc(cs)KVAMeta(cpy)sharedNetworkingLinkAutomaticallyBool",
+            "mangledName": "$s11KochavaMeta0B0C37sharedNetworkingLinkAutomaticallyBoolSbvpZ",
+            "moduleName": "KochavaMeta",
+            "static": true,
+            "declAttributes": [
+              "Final",
+              "AccessControl",
+              "ObjC",
+              "RawDocComment"
+            ],
+            "accessors": [
+              {
+                "kind": "Accessor",
+                "name": "Get",
+                "printedName": "Get()",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "Bool",
+                    "printedName": "Swift.Bool",
+                    "usr": "s:Sb"
+                  }
+                ],
+                "declKind": "Accessor",
+                "usr": "c:@M@KochavaMeta@objc(cs)KVAMeta(cm)sharedNetworkingLinkAutomaticallyBool",
+                "mangledName": "$s11KochavaMeta0B0C37sharedNetworkingLinkAutomaticallyBoolSbvgZ",
+                "moduleName": "KochavaMeta",
+                "static": true,
+                "declAttributes": [
+                  "Final",
+                  "ObjC"
+                ],
+                "accessorKind": "get"
+              },
+              {
+                "kind": "Accessor",
+                "name": "Set",
+                "printedName": "Set()",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "Void",
+                    "printedName": "()"
+                  },
+                  {
+                    "kind": "TypeNominal",
+                    "name": "Bool",
+                    "printedName": "Swift.Bool",
+                    "usr": "s:Sb"
+                  }
+                ],
+                "declKind": "Accessor",
+                "usr": "c:@M@KochavaMeta@objc(cs)KVAMeta(cm)setSharedNetworkingLinkAutomaticallyBool:",
+                "mangledName": "$s11KochavaMeta0B0C37sharedNetworkingLinkAutomaticallyBoolSbvsZ",
+                "moduleName": "KochavaMeta",
+                "static": true,
+                "declAttributes": [
+                  "Final",
+                  "ObjC"
+                ],
+                "accessorKind": "set"
+              },
+              {
+                "kind": "Accessor",
+                "name": "Modify",
+                "printedName": "Modify()",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "Void",
+                    "printedName": "()"
+                  }
+                ],
+                "declKind": "Accessor",
+                "usr": "s:11KochavaMeta0B0C37sharedNetworkingLinkAutomaticallyBoolSbvMZ",
+                "mangledName": "$s11KochavaMeta0B0C37sharedNetworkingLinkAutomaticallyBoolSbvMZ",
+                "moduleName": "KochavaMeta",
+                "static": true,
+                "implicit": true,
+                "declAttributes": [
+                  "Final"
+                ],
+                "accessorKind": "_modify"
+              }
+            ]
+          },
+          {
+            "kind": "Var",
+            "name": "sharedStorageIdentifier",
+            "printedName": "sharedStorageIdentifier",
+            "children": [
+              {
+                "kind": "TypeNominal",
+                "name": "Optional",
+                "printedName": "Swift.String?",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "String",
+                    "printedName": "Swift.String",
+                    "usr": "s:SS"
+                  }
+                ],
+                "usr": "s:Sq"
+              }
+            ],
+            "declKind": "Var",
+            "usr": "c:@M@KochavaMeta@objc(cs)KVAMeta(cpy)sharedStorageIdentifier",
+            "mangledName": "$s11KochavaMeta0B0C23sharedStorageIdentifierSSSgvpZ",
+            "moduleName": "KochavaMeta",
+            "static": true,
+            "declAttributes": [
+              "Final",
+              "AccessControl",
+              "ObjC",
+              "RawDocComment"
+            ],
+            "accessors": [
+              {
+                "kind": "Accessor",
+                "name": "Get",
+                "printedName": "Get()",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "Optional",
+                    "printedName": "Swift.String?",
+                    "children": [
+                      {
+                        "kind": "TypeNominal",
+                        "name": "String",
+                        "printedName": "Swift.String",
+                        "usr": "s:SS"
+                      }
+                    ],
+                    "usr": "s:Sq"
+                  }
+                ],
+                "declKind": "Accessor",
+                "usr": "c:@M@KochavaMeta@objc(cs)KVAMeta(cm)sharedStorageIdentifier",
+                "mangledName": "$s11KochavaMeta0B0C23sharedStorageIdentifierSSSgvgZ",
+                "moduleName": "KochavaMeta",
+                "static": true,
+                "declAttributes": [
+                  "Final",
+                  "ObjC"
+                ],
+                "accessorKind": "get"
+              },
+              {
+                "kind": "Accessor",
+                "name": "Set",
+                "printedName": "Set()",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "Void",
+                    "printedName": "()"
+                  },
+                  {
+                    "kind": "TypeNominal",
+                    "name": "Optional",
+                    "printedName": "Swift.String?",
+                    "children": [
+                      {
+                        "kind": "TypeNominal",
+                        "name": "String",
+                        "printedName": "Swift.String",
+                        "usr": "s:SS"
+                      }
+                    ],
+                    "usr": "s:Sq"
+                  }
+                ],
+                "declKind": "Accessor",
+                "usr": "c:@M@KochavaMeta@objc(cs)KVAMeta(cm)setSharedStorageIdentifier:",
+                "mangledName": "$s11KochavaMeta0B0C23sharedStorageIdentifierSSSgvsZ",
+                "moduleName": "KochavaMeta",
+                "static": true,
+                "declAttributes": [
+                  "Final",
+                  "ObjC"
+                ],
+                "accessorKind": "set"
+              },
+              {
+                "kind": "Accessor",
+                "name": "Modify",
+                "printedName": "Modify()",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "Void",
+                    "printedName": "()"
+                  }
+                ],
+                "declKind": "Accessor",
+                "usr": "s:11KochavaMeta0B0C23sharedStorageIdentifierSSSgvMZ",
+                "mangledName": "$s11KochavaMeta0B0C23sharedStorageIdentifierSSSgvMZ",
+                "moduleName": "KochavaMeta",
+                "static": true,
+                "implicit": true,
+                "declAttributes": [
+                  "Final"
+                ],
+                "accessorKind": "_modify"
+              }
+            ]
+          },
+          {
+            "kind": "Constructor",
+            "name": "init",
+            "printedName": "init()",
+            "children": [
+              {
+                "kind": "TypeNominal",
+                "name": "Meta",
+                "printedName": "KochavaMeta.Meta",
+                "usr": "c:@M@KochavaMeta@objc(cs)KVAMeta"
+              }
+            ],
+            "declKind": "Constructor",
+            "usr": "c:@M@KochavaMeta@objc(cs)KVAMeta(im)init",
+            "mangledName": "$s11KochavaMeta0B0CACycfc",
+            "moduleName": "KochavaMeta",
+            "overriding": true,
+            "implicit": true,
+            "objc_name": "init",
+            "declAttributes": [
+              "Dynamic",
+              "ObjC",
+              "Override"
+            ],
+            "init_kind": "Designated"
+          },
+          {
+            "kind": "TypeDecl",
+            "name": "Datapoints",
+            "printedName": "Datapoints",
+            "children": [
+              {
+                "kind": "Function",
+                "name": "from",
+                "printedName": "from(_:)",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "Optional",
+                    "printedName": "Self?",
+                    "children": [
+                      {
+                        "kind": "TypeNominal",
+                        "name": "DynamicSelf",
+                        "printedName": "Self"
+                      }
+                    ],
+                    "usr": "s:Sq"
+                  },
+                  {
+                    "kind": "TypeNominal",
+                    "name": "Optional",
+                    "printedName": "Any?",
+                    "children": [
+                      {
+                        "kind": "TypeNominal",
+                        "name": "ProtocolComposition",
+                        "printedName": "Any"
+                      }
+                    ],
+                    "usr": "s:Sq"
+                  }
+                ],
+                "declKind": "Func",
+                "usr": "s:11KochavaMeta0B0C10DatapointsC4fromyAEXDSgypSgFZ",
+                "mangledName": "$s11KochavaMeta0B0C10DatapointsC4fromyAEXDSgypSgFZ",
+                "moduleName": "KochavaMeta",
+                "static": true,
+                "declAttributes": [
+                  "Final",
+                  "AccessControl",
+                  "RawDocComment"
+                ],
+                "funcSelfKind": "NonMutating"
+              },
+              {
+                "kind": "Function",
+                "name": "from",
+                "printedName": "from(_:initializedObject:)",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "Optional",
+                    "printedName": "Self?",
+                    "children": [
+                      {
+                        "kind": "TypeNominal",
+                        "name": "DynamicSelf",
+                        "printedName": "Self"
+                      }
+                    ],
+                    "usr": "s:Sq"
+                  },
+                  {
+                    "kind": "TypeNominal",
+                    "name": "Optional",
+                    "printedName": "Any?",
+                    "children": [
+                      {
+                        "kind": "TypeNominal",
+                        "name": "ProtocolComposition",
+                        "printedName": "Any"
+                      }
+                    ],
+                    "usr": "s:Sq"
+                  },
+                  {
+                    "kind": "TypeNominal",
+                    "name": "Optional",
+                    "printedName": "Any?",
+                    "children": [
+                      {
+                        "kind": "TypeNominal",
+                        "name": "ProtocolComposition",
+                        "printedName": "Any"
+                      }
+                    ],
+                    "usr": "s:Sq"
+                  }
+                ],
+                "declKind": "Func",
+                "usr": "s:11KochavaMeta0B0C10DatapointsC4from_17initializedObjectAEXDSgypSg_AItFZ",
+                "mangledName": "$s11KochavaMeta0B0C10DatapointsC4from_17initializedObjectAEXDSgypSg_AItFZ",
+                "moduleName": "KochavaMeta",
+                "static": true,
+                "declAttributes": [
+                  "Final",
+                  "AccessControl",
+                  "DiscardableResult"
+                ],
+                "funcSelfKind": "NonMutating"
+              },
+              {
+                "kind": "Function",
+                "name": "to",
+                "printedName": "to(context:)",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "Optional",
+                    "printedName": "Any?",
+                    "children": [
+                      {
+                        "kind": "TypeNominal",
+                        "name": "ProtocolComposition",
+                        "printedName": "Any"
+                      }
+                    ],
+                    "usr": "s:Sq"
+                  },
+                  {
+                    "kind": "TypeNominal",
+                    "name": "Optional",
+                    "printedName": "KochavaNetworking.Context?",
+                    "children": [
+                      {
+                        "kind": "TypeNominal",
+                        "name": "Context",
+                        "printedName": "KochavaNetworking.Context",
+                        "usr": "c:@M@KochavaNetworking@objc(cs)KVAContext"
+                      }
+                    ],
+                    "usr": "s:Sq"
+                  }
+                ],
+                "declKind": "Func",
+                "usr": "s:11KochavaMeta0B0C10DatapointsC2to7contextypSg0A10Networking7ContextCSg_tF",
+                "mangledName": "$s11KochavaMeta0B0C10DatapointsC2to7contextypSg0A10Networking7ContextCSg_tF",
+                "moduleName": "KochavaMeta",
+                "declAttributes": [
+                  "Final",
+                  "AccessControl",
+                  "RawDocComment"
+                ],
+                "funcSelfKind": "NonMutating"
+              },
+              {
+                "kind": "Function",
+                "name": "configure",
+                "printedName": "configure(with:context:)",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "Void",
+                    "printedName": "()"
+                  },
+                  {
+                    "kind": "TypeNominal",
+                    "name": "Optional",
+                    "printedName": "Any?",
+                    "children": [
+                      {
+                        "kind": "TypeNominal",
+                        "name": "ProtocolComposition",
+                        "printedName": "Any"
+                      }
+                    ],
+                    "usr": "s:Sq"
+                  },
+                  {
+                    "kind": "TypeNominal",
+                    "name": "Optional",
+                    "printedName": "KochavaNetworking.Context?",
+                    "children": [
+                      {
+                        "kind": "TypeNominal",
+                        "name": "Context",
+                        "printedName": "KochavaNetworking.Context",
+                        "usr": "c:@M@KochavaNetworking@objc(cs)KVAContext"
+                      }
+                    ],
+                    "usr": "s:Sq"
+                  }
+                ],
+                "declKind": "Func",
+                "usr": "s:11KochavaMeta0B0C10DatapointsC9configure4with7contextyypSg_0A10Networking7ContextCSgtF",
+                "mangledName": "$s11KochavaMeta0B0C10DatapointsC9configure4with7contextyypSg_0A10Networking7ContextCSgtF",
+                "moduleName": "KochavaMeta",
+                "declAttributes": [
+                  "Final",
+                  "AccessControl"
+                ],
+                "funcSelfKind": "NonMutating"
+              },
+              {
+                "kind": "Var",
+                "name": "logger",
+                "printedName": "logger",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "Logger",
+                    "printedName": "os.Logger",
+                    "usr": "s:2os6LoggerV"
+                  }
+                ],
+                "declKind": "Var",
+                "usr": "s:11KochavaMeta0B0C10DatapointsC6logger2os6LoggerVvpZ",
+                "mangledName": "$s11KochavaMeta0B0C10DatapointsC6logger2os6LoggerVvpZ",
+                "moduleName": "KochavaMeta",
+                "static": true,
+                "declAttributes": [
+                  "HasInitialValue",
+                  "Final",
+                  "HasStorage",
+                  "AccessControl",
+                  "RawDocComment"
+                ],
+                "isLet": true,
+                "hasStorage": true,
+                "accessors": [
+                  {
+                    "kind": "Accessor",
+                    "name": "Get",
+                    "printedName": "Get()",
+                    "children": [
+                      {
+                        "kind": "TypeNominal",
+                        "name": "Logger",
+                        "printedName": "os.Logger",
+                        "usr": "s:2os6LoggerV"
+                      }
+                    ],
+                    "declKind": "Accessor",
+                    "usr": "s:11KochavaMeta0B0C10DatapointsC6logger2os6LoggerVvgZ",
+                    "mangledName": "$s11KochavaMeta0B0C10DatapointsC6logger2os6LoggerVvgZ",
+                    "moduleName": "KochavaMeta",
+                    "static": true,
+                    "implicit": true,
+                    "declAttributes": [
+                      "Final"
+                    ],
+                    "accessorKind": "get"
+                  }
+                ]
+              },
+              {
+                "kind": "Function",
+                "name": "key",
+                "printedName": "key(context:)",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "Optional",
+                    "printedName": "Swift.AnyHashable?",
+                    "children": [
+                      {
+                        "kind": "TypeNominal",
+                        "name": "AnyHashable",
+                        "printedName": "Swift.AnyHashable",
+                        "usr": "s:s11AnyHashableV"
+                      }
+                    ],
+                    "usr": "s:Sq"
+                  },
+                  {
+                    "kind": "TypeNominal",
+                    "name": "Optional",
+                    "printedName": "KochavaNetworking.Context?",
+                    "children": [
+                      {
+                        "kind": "TypeNominal",
+                        "name": "Context",
+                        "printedName": "KochavaNetworking.Context",
+                        "usr": "c:@M@KochavaNetworking@objc(cs)KVAContext"
+                      }
+                    ],
+                    "usr": "s:Sq"
+                  }
+                ],
+                "declKind": "Func",
+                "usr": "s:11KochavaMeta0B0C10DatapointsC3key7contexts11AnyHashableVSg0A10Networking7ContextCSg_tF",
+                "mangledName": "$s11KochavaMeta0B0C10DatapointsC3key7contexts11AnyHashableVSg0A10Networking7ContextCSg_tF",
+                "moduleName": "KochavaMeta",
+                "declAttributes": [
+                  "Final",
+                  "AccessControl",
+                  "RawDocComment"
+                ],
+                "funcSelfKind": "NonMutating"
+              },
+              {
+                "kind": "Var",
+                "name": "type_kochava",
+                "printedName": "type_kochava",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "Kochava_Type",
+                    "printedName": "KochavaNetworking.Kochava_Type",
+                    "usr": "s:17KochavaNetworking0A5_TypeC"
+                  }
+                ],
+                "declKind": "Var",
+                "usr": "s:11KochavaMeta0B0C10DatapointsC12type_kochava0A10Networking0A5_TypeCvpZ",
+                "mangledName": "$s11KochavaMeta0B0C10DatapointsC12type_kochava0A10Networking0A5_TypeCvpZ",
+                "moduleName": "KochavaMeta",
+                "static": true,
+                "declAttributes": [
+                  "HasInitialValue",
+                  "Final",
+                  "HasStorage",
+                  "AccessControl",
+                  "RawDocComment"
+                ],
+                "isLet": true,
+                "hasStorage": true,
+                "accessors": [
+                  {
+                    "kind": "Accessor",
+                    "name": "Get",
+                    "printedName": "Get()",
+                    "children": [
+                      {
+                        "kind": "TypeNominal",
+                        "name": "Kochava_Type",
+                        "printedName": "KochavaNetworking.Kochava_Type",
+                        "usr": "s:17KochavaNetworking0A5_TypeC"
+                      }
+                    ],
+                    "declKind": "Accessor",
+                    "usr": "s:11KochavaMeta0B0C10DatapointsC12type_kochava0A10Networking0A5_TypeCvgZ",
+                    "mangledName": "$s11KochavaMeta0B0C10DatapointsC12type_kochava0A10Networking0A5_TypeCvgZ",
+                    "moduleName": "KochavaMeta",
+                    "static": true,
+                    "implicit": true,
+                    "declAttributes": [
+                      "Final"
+                    ],
+                    "accessorKind": "get"
+                  }
+                ]
+              },
+              {
+                "kind": "Var",
+                "name": "execution",
+                "printedName": "execution",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "Execution",
+                    "printedName": "KochavaNetworking.Execution",
+                    "usr": "s:17KochavaNetworking9ExecutionC"
+                  }
+                ],
+                "declKind": "Var",
+                "usr": "s:11KochavaMeta0B0C10DatapointsC9execution0A10Networking9ExecutionCvp",
+                "mangledName": "$s11KochavaMeta0B0C10DatapointsC9execution0A10Networking9ExecutionCvp",
+                "moduleName": "KochavaMeta",
+                "declAttributes": [
+                  "Final",
+                  "Lazy",
+                  "SetterAccess",
+                  "AccessControl",
+                  "RawDocComment"
+                ],
+                "accessors": [
+                  {
+                    "kind": "Accessor",
+                    "name": "Get",
+                    "printedName": "Get()",
+                    "children": [
+                      {
+                        "kind": "TypeNominal",
+                        "name": "Execution",
+                        "printedName": "KochavaNetworking.Execution",
+                        "usr": "s:17KochavaNetworking9ExecutionC"
+                      }
+                    ],
+                    "declKind": "Accessor",
+                    "usr": "s:11KochavaMeta0B0C10DatapointsC9execution0A10Networking9ExecutionCvg",
+                    "mangledName": "$s11KochavaMeta0B0C10DatapointsC9execution0A10Networking9ExecutionCvg",
+                    "moduleName": "KochavaMeta",
+                    "implicit": true,
+                    "declAttributes": [
+                      "Final"
+                    ],
+                    "accessorKind": "get"
+                  }
+                ]
+              },
+              {
+                "kind": "Function",
+                "name": "invalidate",
+                "printedName": "invalidate()",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "Void",
+                    "printedName": "()"
+                  }
+                ],
+                "declKind": "Func",
+                "usr": "s:11KochavaMeta0B0C10DatapointsC10invalidateyyF",
+                "mangledName": "$s11KochavaMeta0B0C10DatapointsC10invalidateyyF",
+                "moduleName": "KochavaMeta",
+                "declAttributes": [
+                  "Final",
+                  "AccessControl",
+                  "RawDocComment"
+                ],
+                "funcSelfKind": "NonMutating"
+              },
+              {
+                "kind": "Function",
+                "name": "anonIDString",
+                "printedName": "anonIDString()",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "Optional",
+                    "printedName": "Swift.String?",
+                    "children": [
+                      {
+                        "kind": "TypeNominal",
+                        "name": "String",
+                        "printedName": "Swift.String",
+                        "usr": "s:SS"
+                      }
+                    ],
+                    "usr": "s:Sq"
+                  }
+                ],
+                "declKind": "Func",
+                "usr": "s:11KochavaMeta0B0C10DatapointsC12anonIDStringSSSgyF",
+                "mangledName": "$s11KochavaMeta0B0C10DatapointsC12anonIDStringSSSgyF",
+                "moduleName": "KochavaMeta",
+                "declAttributes": [
+                  "Final",
+                  "AccessControl",
+                  "RawDocComment"
+                ],
+                "funcSelfKind": "NonMutating"
+              },
+              {
+                "kind": "Var",
+                "name": "anonIDMethodString",
+                "printedName": "anonIDMethodString",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "Optional",
+                    "printedName": "Swift.String?",
+                    "children": [
+                      {
+                        "kind": "TypeNominal",
+                        "name": "String",
+                        "printedName": "Swift.String",
+                        "usr": "s:SS"
+                      }
+                    ],
+                    "usr": "s:Sq"
+                  }
+                ],
+                "declKind": "Var",
+                "usr": "s:11KochavaMeta0B0C10DatapointsC18anonIDMethodStringSSSgvp",
+                "mangledName": "$s11KochavaMeta0B0C10DatapointsC18anonIDMethodStringSSSgvp",
+                "moduleName": "KochavaMeta",
+                "declAttributes": [
+                  "HasInitialValue",
+                  "Final",
+                  "HasStorage",
+                  "SetterAccess",
+                  "AccessControl",
+                  "RawDocComment"
+                ],
+                "hasStorage": true,
+                "accessors": [
+                  {
+                    "kind": "Accessor",
+                    "name": "Get",
+                    "printedName": "Get()",
+                    "children": [
+                      {
+                        "kind": "TypeNominal",
+                        "name": "Optional",
+                        "printedName": "Swift.String?",
+                        "children": [
+                          {
+                            "kind": "TypeNominal",
+                            "name": "String",
+                            "printedName": "Swift.String",
+                            "usr": "s:SS"
+                          }
+                        ],
+                        "usr": "s:Sq"
+                      }
+                    ],
+                    "declKind": "Accessor",
+                    "usr": "s:11KochavaMeta0B0C10DatapointsC18anonIDMethodStringSSSgvg",
+                    "mangledName": "$s11KochavaMeta0B0C10DatapointsC18anonIDMethodStringSSSgvg",
+                    "moduleName": "KochavaMeta",
+                    "implicit": true,
+                    "declAttributes": [
+                      "Final"
+                    ],
+                    "accessorKind": "get"
+                  }
+                ]
+              },
+              {
+                "kind": "Var",
+                "name": "anonIDMethodAPIString",
+                "printedName": "anonIDMethodAPIString",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "String",
+                    "printedName": "Swift.String",
+                    "usr": "s:SS"
+                  }
+                ],
+                "declKind": "Var",
+                "usr": "s:11KochavaMeta0B0C10DatapointsC21anonIDMethodAPIStringSSvpZ",
+                "mangledName": "$s11KochavaMeta0B0C10DatapointsC21anonIDMethodAPIStringSSvpZ",
+                "moduleName": "KochavaMeta",
+                "static": true,
+                "declAttributes": [
+                  "HasInitialValue",
+                  "Final",
+                  "HasStorage",
+                  "AccessControl",
+                  "RawDocComment"
+                ],
+                "isLet": true,
+                "hasStorage": true,
+                "accessors": [
+                  {
+                    "kind": "Accessor",
+                    "name": "Get",
+                    "printedName": "Get()",
+                    "children": [
+                      {
+                        "kind": "TypeNominal",
+                        "name": "String",
+                        "printedName": "Swift.String",
+                        "usr": "s:SS"
+                      }
+                    ],
+                    "declKind": "Accessor",
+                    "usr": "s:11KochavaMeta0B0C10DatapointsC21anonIDMethodAPIStringSSvgZ",
+                    "mangledName": "$s11KochavaMeta0B0C10DatapointsC21anonIDMethodAPIStringSSvgZ",
+                    "moduleName": "KochavaMeta",
+                    "static": true,
+                    "implicit": true,
+                    "declAttributes": [
+                      "Final"
+                    ],
+                    "accessorKind": "get"
+                  }
+                ]
+              },
+              {
+                "kind": "Var",
+                "name": "anonIDMethodFileString",
+                "printedName": "anonIDMethodFileString",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "String",
+                    "printedName": "Swift.String",
+                    "usr": "s:SS"
+                  }
+                ],
+                "declKind": "Var",
+                "usr": "s:11KochavaMeta0B0C10DatapointsC22anonIDMethodFileStringSSvpZ",
+                "mangledName": "$s11KochavaMeta0B0C10DatapointsC22anonIDMethodFileStringSSvpZ",
+                "moduleName": "KochavaMeta",
+                "static": true,
+                "declAttributes": [
+                  "HasInitialValue",
+                  "Final",
+                  "HasStorage",
+                  "AccessControl",
+                  "RawDocComment"
+                ],
+                "isLet": true,
+                "hasStorage": true,
+                "accessors": [
+                  {
+                    "kind": "Accessor",
+                    "name": "Get",
+                    "printedName": "Get()",
+                    "children": [
+                      {
+                        "kind": "TypeNominal",
+                        "name": "String",
+                        "printedName": "Swift.String",
+                        "usr": "s:SS"
+                      }
+                    ],
+                    "declKind": "Accessor",
+                    "usr": "s:11KochavaMeta0B0C10DatapointsC22anonIDMethodFileStringSSvgZ",
+                    "mangledName": "$s11KochavaMeta0B0C10DatapointsC22anonIDMethodFileStringSSvgZ",
+                    "moduleName": "KochavaMeta",
+                    "static": true,
+                    "implicit": true,
+                    "declAttributes": [
+                      "Final"
+                    ],
+                    "accessorKind": "get"
+                  }
+                ]
+              },
+              {
+                "kind": "Var",
+                "name": "anonIDStringAdapter",
+                "printedName": "anonIDStringAdapter",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "Adapter",
+                    "printedName": "KochavaNetworking.Adapter",
+                    "usr": "s:17KochavaNetworking7AdapterC"
+                  }
+                ],
+                "declKind": "Var",
+                "usr": "s:11KochavaMeta0B0C10DatapointsC19anonIDStringAdapter0A10Networking0F0Cvp",
+                "mangledName": "$s11KochavaMeta0B0C10DatapointsC19anonIDStringAdapter0A10Networking0F0Cvp",
+                "moduleName": "KochavaMeta",
+                "declAttributes": [
+                  "Final",
+                  "Lazy",
+                  "SetterAccess",
+                  "AccessControl",
+                  "RawDocComment"
+                ],
+                "accessors": [
+                  {
+                    "kind": "Accessor",
+                    "name": "Get",
+                    "printedName": "Get()",
+                    "children": [
+                      {
+                        "kind": "TypeNominal",
+                        "name": "Adapter",
+                        "printedName": "KochavaNetworking.Adapter",
+                        "usr": "s:17KochavaNetworking7AdapterC"
+                      }
+                    ],
+                    "declKind": "Accessor",
+                    "usr": "s:11KochavaMeta0B0C10DatapointsC19anonIDStringAdapter0A10Networking0F0Cvg",
+                    "mangledName": "$s11KochavaMeta0B0C10DatapointsC19anonIDStringAdapter0A10Networking0F0Cvg",
+                    "moduleName": "KochavaMeta",
+                    "implicit": true,
+                    "declAttributes": [
+                      "Final"
+                    ],
+                    "accessorKind": "get"
+                  }
+                ]
+              },
+              {
+                "kind": "Var",
+                "name": "anonIDMethodStringAdapter",
+                "printedName": "anonIDMethodStringAdapter",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "Adapter",
+                    "printedName": "KochavaNetworking.Adapter",
+                    "usr": "s:17KochavaNetworking7AdapterC"
+                  }
+                ],
+                "declKind": "Var",
+                "usr": "s:11KochavaMeta0B0C10DatapointsC25anonIDMethodStringAdapter0A10Networking0G0Cvp",
+                "mangledName": "$s11KochavaMeta0B0C10DatapointsC25anonIDMethodStringAdapter0A10Networking0G0Cvp",
+                "moduleName": "KochavaMeta",
+                "declAttributes": [
+                  "Final",
+                  "Lazy",
+                  "SetterAccess",
+                  "AccessControl",
+                  "RawDocComment"
+                ],
+                "accessors": [
+                  {
+                    "kind": "Accessor",
+                    "name": "Get",
+                    "printedName": "Get()",
+                    "children": [
+                      {
+                        "kind": "TypeNominal",
+                        "name": "Adapter",
+                        "printedName": "KochavaNetworking.Adapter",
+                        "usr": "s:17KochavaNetworking7AdapterC"
+                      }
+                    ],
+                    "declKind": "Accessor",
+                    "usr": "s:11KochavaMeta0B0C10DatapointsC25anonIDMethodStringAdapter0A10Networking0G0Cvg",
+                    "mangledName": "$s11KochavaMeta0B0C10DatapointsC25anonIDMethodStringAdapter0A10Networking0G0Cvg",
+                    "moduleName": "KochavaMeta",
+                    "implicit": true,
+                    "declAttributes": [
+                      "Final"
+                    ],
+                    "accessorKind": "get"
+                  }
+                ]
+              }
+            ],
+            "declKind": "Class",
+            "usr": "s:11KochavaMeta0B0C10DatapointsC",
+            "mangledName": "$s11KochavaMeta0B0C10DatapointsC",
+            "moduleName": "KochavaMeta",
+            "objc_name": "KVAMeta_Datapoints",
+            "declAttributes": [
+              "Final",
+              "AccessControl",
+              "ObjC",
+              "RawDocComment"
+            ],
+            "isFromExtension": true,
+            "superclassUsr": "c:objc(cs)NSObject",
+            "hasMissingDesignatedInitializers": true,
+            "inheritsConvenienceInitializers": true,
+            "superclassNames": [
+              "ObjectiveC.NSObject"
+            ],
+            "conformances": [
+              {
+                "kind": "Conformance",
+                "name": "ConfigurableWith",
+                "printedName": "ConfigurableWith",
+                "usr": "s:17KochavaNetworking16ConfigurableWithP",
+                "mangledName": "$s17KochavaNetworking16ConfigurableWithP"
+              },
+              {
+                "kind": "Conformance",
+                "name": "DecodableFrom",
+                "printedName": "DecodableFrom",
+                "usr": "s:17KochavaNetworking13DecodableFromP",
+                "mangledName": "$s17KochavaNetworking13DecodableFromP"
+              },
+              {
+                "kind": "Conformance",
+                "name": "DecodableFromWithInitializedObject",
+                "printedName": "DecodableFromWithInitializedObject",
+                "usr": "s:17KochavaNetworking34DecodableFromWithInitializedObjectP",
+                "mangledName": "$s17KochavaNetworking34DecodableFromWithInitializedObjectP"
+              },
+              {
+                "kind": "Conformance",
+                "name": "EncodableTo",
+                "printedName": "EncodableTo",
+                "usr": "s:17KochavaNetworking11EncodableToP",
+                "mangledName": "$s17KochavaNetworking11EncodableToP"
+              },
+              {
+                "kind": "Conformance",
+                "name": "Executor",
+                "printedName": "Executor",
+                "usr": "s:17KochavaNetworking8ExecutorP",
+                "mangledName": "$s17KochavaNetworking8ExecutorP"
+              },
+              {
+                "kind": "Conformance",
+                "name": "Invalidatable",
+                "printedName": "Invalidatable",
+                "usr": "s:17KochavaNetworking13InvalidatableP",
+                "mangledName": "$s17KochavaNetworking13InvalidatableP"
+              },
+              {
+                "kind": "Conformance",
+                "name": "Keyable",
+                "printedName": "Keyable",
+                "usr": "s:17KochavaNetworking7KeyableP",
+                "mangledName": "$s17KochavaNetworking7KeyableP"
+              },
+              {
+                "kind": "Conformance",
+                "name": "Provider",
+                "printedName": "Provider",
+                "usr": "s:2os6LoggerV17KochavaNetworkingE8ProviderP",
+                "mangledName": "$s2os6LoggerV17KochavaNetworkingE8ProviderP"
+              },
+              {
+                "kind": "Conformance",
+                "name": "Copyable",
+                "printedName": "Copyable",
+                "usr": "s:s8CopyableP",
+                "mangledName": "$ss8CopyableP"
+              },
+              {
+                "kind": "Conformance",
+                "name": "Escapable",
+                "printedName": "Escapable",
+                "usr": "s:s9EscapableP",
+                "mangledName": "$ss9EscapableP"
+              },
+              {
+                "kind": "Conformance",
+                "name": "Equatable",
+                "printedName": "Equatable",
+                "usr": "s:SQ",
+                "mangledName": "$sSQ"
+              },
+              {
+                "kind": "Conformance",
+                "name": "Hashable",
+                "printedName": "Hashable",
+                "usr": "s:SH",
+                "mangledName": "$sSH"
+              },
+              {
+                "kind": "Conformance",
+                "name": "CVarArg",
+                "printedName": "CVarArg",
+                "usr": "s:s7CVarArgP",
+                "mangledName": "$ss7CVarArgP"
+              },
+              {
+                "kind": "Conformance",
+                "name": "_KeyValueCodingAndObservingPublishing",
+                "printedName": "_KeyValueCodingAndObservingPublishing",
+                "usr": "s:10Foundation37_KeyValueCodingAndObservingPublishingP",
+                "mangledName": "$s10Foundation37_KeyValueCodingAndObservingPublishingP"
+              },
+              {
+                "kind": "Conformance",
+                "name": "_KeyValueCodingAndObserving",
+                "printedName": "_KeyValueCodingAndObserving",
+                "usr": "s:10Foundation27_KeyValueCodingAndObservingP",
+                "mangledName": "$s10Foundation27_KeyValueCodingAndObservingP"
+              },
+              {
+                "kind": "Conformance",
+                "name": "CustomStringConvertible",
+                "printedName": "CustomStringConvertible",
+                "usr": "s:s23CustomStringConvertibleP",
+                "mangledName": "$ss23CustomStringConvertibleP"
+              },
+              {
+                "kind": "Conformance",
+                "name": "CustomDebugStringConvertible",
+                "printedName": "CustomDebugStringConvertible",
+                "usr": "s:s28CustomDebugStringConvertibleP",
+                "mangledName": "$ss28CustomDebugStringConvertibleP"
+              },
+              {
+                "kind": "Conformance",
+                "name": "Typed",
+                "printedName": "Typed",
+                "usr": "s:17KochavaNetworking5TypedP",
+                "mangledName": "$s17KochavaNetworking5TypedP"
+              }
+            ]
+          },
+          {
+            "kind": "TypeDecl",
+            "name": "General",
+            "printedName": "General",
+            "children": [
+              {
+                "kind": "Function",
+                "name": "from",
+                "printedName": "from(_:)",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "Optional",
+                    "printedName": "Self?",
+                    "children": [
+                      {
+                        "kind": "TypeNominal",
+                        "name": "DynamicSelf",
+                        "printedName": "Self"
+                      }
+                    ],
+                    "usr": "s:Sq"
+                  },
+                  {
+                    "kind": "TypeNominal",
+                    "name": "Optional",
+                    "printedName": "Any?",
+                    "children": [
+                      {
+                        "kind": "TypeNominal",
+                        "name": "ProtocolComposition",
+                        "printedName": "Any"
+                      }
+                    ],
+                    "usr": "s:Sq"
+                  }
+                ],
+                "declKind": "Func",
+                "usr": "s:11KochavaMeta0B0C7GeneralC4fromyAEXDSgypSgFZ",
+                "mangledName": "$s11KochavaMeta0B0C7GeneralC4fromyAEXDSgypSgFZ",
+                "moduleName": "KochavaMeta",
+                "static": true,
+                "declAttributes": [
+                  "Final",
+                  "AccessControl",
+                  "RawDocComment"
+                ],
+                "funcSelfKind": "NonMutating"
+              },
+              {
+                "kind": "Function",
+                "name": "from",
+                "printedName": "from(_:initializedObject:)",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "Optional",
+                    "printedName": "Self?",
+                    "children": [
+                      {
+                        "kind": "TypeNominal",
+                        "name": "DynamicSelf",
+                        "printedName": "Self"
+                      }
+                    ],
+                    "usr": "s:Sq"
+                  },
+                  {
+                    "kind": "TypeNominal",
+                    "name": "Optional",
+                    "printedName": "Any?",
+                    "children": [
+                      {
+                        "kind": "TypeNominal",
+                        "name": "ProtocolComposition",
+                        "printedName": "Any"
+                      }
+                    ],
+                    "usr": "s:Sq"
+                  },
+                  {
+                    "kind": "TypeNominal",
+                    "name": "Optional",
+                    "printedName": "Any?",
+                    "children": [
+                      {
+                        "kind": "TypeNominal",
+                        "name": "ProtocolComposition",
+                        "printedName": "Any"
+                      }
+                    ],
+                    "usr": "s:Sq"
+                  }
+                ],
+                "declKind": "Func",
+                "usr": "s:11KochavaMeta0B0C7GeneralC4from_17initializedObjectAEXDSgypSg_AItFZ",
+                "mangledName": "$s11KochavaMeta0B0C7GeneralC4from_17initializedObjectAEXDSgypSg_AItFZ",
+                "moduleName": "KochavaMeta",
+                "static": true,
+                "declAttributes": [
+                  "Final",
+                  "AccessControl",
+                  "DiscardableResult"
+                ],
+                "funcSelfKind": "NonMutating"
+              },
+              {
+                "kind": "Function",
+                "name": "to",
+                "printedName": "to(context:)",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "Optional",
+                    "printedName": "Any?",
+                    "children": [
+                      {
+                        "kind": "TypeNominal",
+                        "name": "ProtocolComposition",
+                        "printedName": "Any"
+                      }
+                    ],
+                    "usr": "s:Sq"
+                  },
+                  {
+                    "kind": "TypeNominal",
+                    "name": "Optional",
+                    "printedName": "KochavaNetworking.Context?",
+                    "children": [
+                      {
+                        "kind": "TypeNominal",
+                        "name": "Context",
+                        "printedName": "KochavaNetworking.Context",
+                        "usr": "c:@M@KochavaNetworking@objc(cs)KVAContext"
+                      }
+                    ],
+                    "usr": "s:Sq"
+                  }
+                ],
+                "declKind": "Func",
+                "usr": "s:11KochavaMeta0B0C7GeneralC2to7contextypSg0A10Networking7ContextCSg_tF",
+                "mangledName": "$s11KochavaMeta0B0C7GeneralC2to7contextypSg0A10Networking7ContextCSg_tF",
+                "moduleName": "KochavaMeta",
+                "declAttributes": [
+                  "Final",
+                  "AccessControl",
+                  "RawDocComment"
+                ],
+                "funcSelfKind": "NonMutating"
+              },
+              {
+                "kind": "Function",
+                "name": "configure",
+                "printedName": "configure(with:context:)",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "Void",
+                    "printedName": "()"
+                  },
+                  {
+                    "kind": "TypeNominal",
+                    "name": "Optional",
+                    "printedName": "Any?",
+                    "children": [
+                      {
+                        "kind": "TypeNominal",
+                        "name": "ProtocolComposition",
+                        "printedName": "Any"
+                      }
+                    ],
+                    "usr": "s:Sq"
+                  },
+                  {
+                    "kind": "TypeNominal",
+                    "name": "Optional",
+                    "printedName": "KochavaNetworking.Context?",
+                    "children": [
+                      {
+                        "kind": "TypeNominal",
+                        "name": "Context",
+                        "printedName": "KochavaNetworking.Context",
+                        "usr": "c:@M@KochavaNetworking@objc(cs)KVAContext"
+                      }
+                    ],
+                    "usr": "s:Sq"
+                  }
+                ],
+                "declKind": "Func",
+                "usr": "s:11KochavaMeta0B0C7GeneralC9configure4with7contextyypSg_0A10Networking7ContextCSgtF",
+                "mangledName": "$s11KochavaMeta0B0C7GeneralC9configure4with7contextyypSg_0A10Networking7ContextCSgtF",
+                "moduleName": "KochavaMeta",
+                "declAttributes": [
+                  "Final",
+                  "AccessControl"
+                ],
+                "funcSelfKind": "NonMutating"
+              },
+              {
+                "kind": "Function",
+                "name": "start",
+                "printedName": "start()",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "Void",
+                    "printedName": "()"
+                  }
+                ],
+                "declKind": "Func",
+                "usr": "s:11KochavaMeta0B0C7GeneralC5startyyF",
+                "mangledName": "$s11KochavaMeta0B0C7GeneralC5startyyF",
+                "moduleName": "KochavaMeta",
+                "declAttributes": [
+                  "Final",
+                  "AccessControl",
+                  "RawDocComment"
+                ],
+                "funcSelfKind": "NonMutating"
+              },
+              {
+                "kind": "Var",
+                "name": "logger",
+                "printedName": "logger",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "Logger",
+                    "printedName": "os.Logger",
+                    "usr": "s:2os6LoggerV"
+                  }
+                ],
+                "declKind": "Var",
+                "usr": "s:11KochavaMeta0B0C7GeneralC6logger2os6LoggerVvpZ",
+                "mangledName": "$s11KochavaMeta0B0C7GeneralC6logger2os6LoggerVvpZ",
+                "moduleName": "KochavaMeta",
+                "static": true,
+                "declAttributes": [
+                  "HasInitialValue",
+                  "Final",
+                  "HasStorage",
+                  "AccessControl",
+                  "RawDocComment"
+                ],
+                "isLet": true,
+                "hasStorage": true,
+                "accessors": [
+                  {
+                    "kind": "Accessor",
+                    "name": "Get",
+                    "printedName": "Get()",
+                    "children": [
+                      {
+                        "kind": "TypeNominal",
+                        "name": "Logger",
+                        "printedName": "os.Logger",
+                        "usr": "s:2os6LoggerV"
+                      }
+                    ],
+                    "declKind": "Accessor",
+                    "usr": "s:11KochavaMeta0B0C7GeneralC6logger2os6LoggerVvgZ",
+                    "mangledName": "$s11KochavaMeta0B0C7GeneralC6logger2os6LoggerVvgZ",
+                    "moduleName": "KochavaMeta",
+                    "static": true,
+                    "implicit": true,
+                    "declAttributes": [
+                      "Final"
+                    ],
+                    "accessorKind": "get"
+                  }
+                ]
+              },
+              {
+                "kind": "Function",
+                "name": "key",
+                "printedName": "key(context:)",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "Optional",
+                    "printedName": "Swift.AnyHashable?",
+                    "children": [
+                      {
+                        "kind": "TypeNominal",
+                        "name": "AnyHashable",
+                        "printedName": "Swift.AnyHashable",
+                        "usr": "s:s11AnyHashableV"
+                      }
+                    ],
+                    "usr": "s:Sq"
+                  },
+                  {
+                    "kind": "TypeNominal",
+                    "name": "Optional",
+                    "printedName": "KochavaNetworking.Context?",
+                    "children": [
+                      {
+                        "kind": "TypeNominal",
+                        "name": "Context",
+                        "printedName": "KochavaNetworking.Context",
+                        "usr": "c:@M@KochavaNetworking@objc(cs)KVAContext"
+                      }
+                    ],
+                    "usr": "s:Sq"
+                  }
+                ],
+                "declKind": "Func",
+                "usr": "s:11KochavaMeta0B0C7GeneralC3key7contexts11AnyHashableVSg0A10Networking7ContextCSg_tF",
+                "mangledName": "$s11KochavaMeta0B0C7GeneralC3key7contexts11AnyHashableVSg0A10Networking7ContextCSg_tF",
+                "moduleName": "KochavaMeta",
+                "declAttributes": [
+                  "Final",
+                  "AccessControl",
+                  "RawDocComment"
+                ],
+                "funcSelfKind": "NonMutating"
+              },
+              {
+                "kind": "Var",
+                "name": "type_kochava",
+                "printedName": "type_kochava",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "Kochava_Type",
+                    "printedName": "KochavaNetworking.Kochava_Type",
+                    "usr": "s:17KochavaNetworking0A5_TypeC"
+                  }
+                ],
+                "declKind": "Var",
+                "usr": "s:11KochavaMeta0B0C7GeneralC12type_kochava0A10Networking0A5_TypeCvpZ",
+                "mangledName": "$s11KochavaMeta0B0C7GeneralC12type_kochava0A10Networking0A5_TypeCvpZ",
+                "moduleName": "KochavaMeta",
+                "static": true,
+                "declAttributes": [
+                  "HasInitialValue",
+                  "Final",
+                  "HasStorage",
+                  "AccessControl",
+                  "RawDocComment"
+                ],
+                "isLet": true,
+                "hasStorage": true,
+                "accessors": [
+                  {
+                    "kind": "Accessor",
+                    "name": "Get",
+                    "printedName": "Get()",
+                    "children": [
+                      {
+                        "kind": "TypeNominal",
+                        "name": "Kochava_Type",
+                        "printedName": "KochavaNetworking.Kochava_Type",
+                        "usr": "s:17KochavaNetworking0A5_TypeC"
+                      }
+                    ],
+                    "declKind": "Accessor",
+                    "usr": "s:11KochavaMeta0B0C7GeneralC12type_kochava0A10Networking0A5_TypeCvgZ",
+                    "mangledName": "$s11KochavaMeta0B0C7GeneralC12type_kochava0A10Networking0A5_TypeCvgZ",
+                    "moduleName": "KochavaMeta",
+                    "static": true,
+                    "implicit": true,
+                    "declAttributes": [
+                      "Final"
+                    ],
+                    "accessorKind": "get"
+                  }
+                ]
+              },
+              {
+                "kind": "Var",
+                "name": "execution",
+                "printedName": "execution",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "Execution",
+                    "printedName": "KochavaNetworking.Execution",
+                    "usr": "s:17KochavaNetworking9ExecutionC"
+                  }
+                ],
+                "declKind": "Var",
+                "usr": "s:11KochavaMeta0B0C7GeneralC9execution0A10Networking9ExecutionCvp",
+                "mangledName": "$s11KochavaMeta0B0C7GeneralC9execution0A10Networking9ExecutionCvp",
+                "moduleName": "KochavaMeta",
+                "declAttributes": [
+                  "Final",
+                  "Lazy",
+                  "SetterAccess",
+                  "AccessControl",
+                  "RawDocComment"
+                ],
+                "accessors": [
+                  {
+                    "kind": "Accessor",
+                    "name": "Get",
+                    "printedName": "Get()",
+                    "children": [
+                      {
+                        "kind": "TypeNominal",
+                        "name": "Execution",
+                        "printedName": "KochavaNetworking.Execution",
+                        "usr": "s:17KochavaNetworking9ExecutionC"
+                      }
+                    ],
+                    "declKind": "Accessor",
+                    "usr": "s:11KochavaMeta0B0C7GeneralC9execution0A10Networking9ExecutionCvg",
+                    "mangledName": "$s11KochavaMeta0B0C7GeneralC9execution0A10Networking9ExecutionCvg",
+                    "moduleName": "KochavaMeta",
+                    "implicit": true,
+                    "declAttributes": [
+                      "Final"
+                    ],
+                    "accessorKind": "get"
+                  }
+                ]
+              },
+              {
+                "kind": "Function",
+                "name": "invalidate",
+                "printedName": "invalidate()",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "Void",
+                    "printedName": "()"
+                  }
+                ],
+                "declKind": "Func",
+                "usr": "s:11KochavaMeta0B0C7GeneralC10invalidateyyF",
+                "mangledName": "$s11KochavaMeta0B0C7GeneralC10invalidateyyF",
+                "moduleName": "KochavaMeta",
+                "declAttributes": [
+                  "Final",
+                  "AccessControl",
+                  "RawDocComment"
+                ],
+                "funcSelfKind": "NonMutating"
+              },
+              {
+                "kind": "Var",
+                "name": "storageIdentifierAdapter",
+                "printedName": "storageIdentifierAdapter",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "Adapter",
+                    "printedName": "KochavaNetworking.Adapter",
+                    "usr": "s:17KochavaNetworking7AdapterC"
+                  }
+                ],
+                "declKind": "Var",
+                "usr": "s:11KochavaMeta0B0C7GeneralC24storageIdentifierAdapter0A10Networking0F0Cvp",
+                "mangledName": "$s11KochavaMeta0B0C7GeneralC24storageIdentifierAdapter0A10Networking0F0Cvp",
+                "moduleName": "KochavaMeta",
+                "declAttributes": [
+                  "Final",
+                  "Lazy",
+                  "SetterAccess",
+                  "AccessControl",
+                  "RawDocComment"
+                ],
+                "accessors": [
+                  {
+                    "kind": "Accessor",
+                    "name": "Get",
+                    "printedName": "Get()",
+                    "children": [
+                      {
+                        "kind": "TypeNominal",
+                        "name": "Adapter",
+                        "printedName": "KochavaNetworking.Adapter",
+                        "usr": "s:17KochavaNetworking7AdapterC"
+                      }
+                    ],
+                    "declKind": "Accessor",
+                    "usr": "s:11KochavaMeta0B0C7GeneralC24storageIdentifierAdapter0A10Networking0F0Cvg",
+                    "mangledName": "$s11KochavaMeta0B0C7GeneralC24storageIdentifierAdapter0A10Networking0F0Cvg",
+                    "moduleName": "KochavaMeta",
+                    "implicit": true,
+                    "declAttributes": [
+                      "Final"
+                    ],
+                    "accessorKind": "get"
+                  }
+                ]
+              },
+              {
+                "kind": "Constructor",
+                "name": "init",
+                "printedName": "init()",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "General",
+                    "printedName": "KochavaMeta.Meta.General",
+                    "usr": "s:11KochavaMeta0B0C7GeneralC"
+                  }
+                ],
+                "declKind": "Constructor",
+                "usr": "s:11KochavaMeta0B0C7GeneralCAEycfc",
+                "mangledName": "$s11KochavaMeta0B0C7GeneralCAEycfc",
+                "moduleName": "KochavaMeta",
+                "overriding": true,
+                "implicit": true,
+                "objc_name": "init",
+                "declAttributes": [
+                  "Dynamic",
+                  "ObjC",
+                  "Override"
+                ],
+                "init_kind": "Designated"
+              }
+            ],
+            "declKind": "Class",
+            "usr": "s:11KochavaMeta0B0C7GeneralC",
+            "mangledName": "$s11KochavaMeta0B0C7GeneralC",
+            "moduleName": "KochavaMeta",
+            "objc_name": "KVAMeta_General",
+            "declAttributes": [
+              "Final",
+              "AccessControl",
+              "ObjC",
+              "RawDocComment"
+            ],
+            "isFromExtension": true,
+            "superclassUsr": "c:objc(cs)NSObject",
+            "hasMissingDesignatedInitializers": true,
+            "superclassNames": [
+              "ObjectiveC.NSObject"
+            ],
+            "conformances": [
+              {
+                "kind": "Conformance",
+                "name": "ConfigurableWith",
+                "printedName": "ConfigurableWith",
+                "usr": "s:17KochavaNetworking16ConfigurableWithP",
+                "mangledName": "$s17KochavaNetworking16ConfigurableWithP"
+              },
+              {
+                "kind": "Conformance",
+                "name": "DecodableFrom",
+                "printedName": "DecodableFrom",
+                "usr": "s:17KochavaNetworking13DecodableFromP",
+                "mangledName": "$s17KochavaNetworking13DecodableFromP"
+              },
+              {
+                "kind": "Conformance",
+                "name": "DecodableFromWithInitializedObject",
+                "printedName": "DecodableFromWithInitializedObject",
+                "usr": "s:17KochavaNetworking34DecodableFromWithInitializedObjectP",
+                "mangledName": "$s17KochavaNetworking34DecodableFromWithInitializedObjectP"
+              },
+              {
+                "kind": "Conformance",
+                "name": "EncodableTo",
+                "printedName": "EncodableTo",
+                "usr": "s:17KochavaNetworking11EncodableToP",
+                "mangledName": "$s17KochavaNetworking11EncodableToP"
+              },
+              {
+                "kind": "Conformance",
+                "name": "Executor",
+                "printedName": "Executor",
+                "usr": "s:17KochavaNetworking8ExecutorP",
+                "mangledName": "$s17KochavaNetworking8ExecutorP"
+              },
+              {
+                "kind": "Conformance",
+                "name": "Invalidatable",
+                "printedName": "Invalidatable",
+                "usr": "s:17KochavaNetworking13InvalidatableP",
+                "mangledName": "$s17KochavaNetworking13InvalidatableP"
+              },
+              {
+                "kind": "Conformance",
+                "name": "Keyable",
+                "printedName": "Keyable",
+                "usr": "s:17KochavaNetworking7KeyableP",
+                "mangledName": "$s17KochavaNetworking7KeyableP"
+              },
+              {
+                "kind": "Conformance",
+                "name": "Provider",
+                "printedName": "Provider",
+                "usr": "s:2os6LoggerV17KochavaNetworkingE8ProviderP",
+                "mangledName": "$s2os6LoggerV17KochavaNetworkingE8ProviderP"
+              },
+              {
+                "kind": "Conformance",
+                "name": "Startable",
+                "printedName": "Startable",
+                "usr": "s:17KochavaNetworking9StartableP",
+                "mangledName": "$s17KochavaNetworking9StartableP"
+              },
+              {
+                "kind": "Conformance",
+                "name": "Copyable",
+                "printedName": "Copyable",
+                "usr": "s:s8CopyableP",
+                "mangledName": "$ss8CopyableP"
+              },
+              {
+                "kind": "Conformance",
+                "name": "Escapable",
+                "printedName": "Escapable",
+                "usr": "s:s9EscapableP",
+                "mangledName": "$ss9EscapableP"
+              },
+              {
+                "kind": "Conformance",
+                "name": "Equatable",
+                "printedName": "Equatable",
+                "usr": "s:SQ",
+                "mangledName": "$sSQ"
+              },
+              {
+                "kind": "Conformance",
+                "name": "Hashable",
+                "printedName": "Hashable",
+                "usr": "s:SH",
+                "mangledName": "$sSH"
+              },
+              {
+                "kind": "Conformance",
+                "name": "CVarArg",
+                "printedName": "CVarArg",
+                "usr": "s:s7CVarArgP",
+                "mangledName": "$ss7CVarArgP"
+              },
+              {
+                "kind": "Conformance",
+                "name": "_KeyValueCodingAndObservingPublishing",
+                "printedName": "_KeyValueCodingAndObservingPublishing",
+                "usr": "s:10Foundation37_KeyValueCodingAndObservingPublishingP",
+                "mangledName": "$s10Foundation37_KeyValueCodingAndObservingPublishingP"
+              },
+              {
+                "kind": "Conformance",
+                "name": "_KeyValueCodingAndObserving",
+                "printedName": "_KeyValueCodingAndObserving",
+                "usr": "s:10Foundation27_KeyValueCodingAndObservingP",
+                "mangledName": "$s10Foundation27_KeyValueCodingAndObservingP"
+              },
+              {
+                "kind": "Conformance",
+                "name": "CustomStringConvertible",
+                "printedName": "CustomStringConvertible",
+                "usr": "s:s23CustomStringConvertibleP",
+                "mangledName": "$ss23CustomStringConvertibleP"
+              },
+              {
+                "kind": "Conformance",
+                "name": "CustomDebugStringConvertible",
+                "printedName": "CustomDebugStringConvertible",
+                "usr": "s:s28CustomDebugStringConvertibleP",
+                "mangledName": "$ss28CustomDebugStringConvertibleP"
+              },
+              {
+                "kind": "Conformance",
+                "name": "Typed",
+                "printedName": "Typed",
+                "usr": "s:17KochavaNetworking5TypedP",
+                "mangledName": "$s17KochavaNetworking5TypedP"
+              }
+            ]
+          }
+        ],
+        "declKind": "Class",
+        "usr": "c:@M@KochavaMeta@objc(cs)KVAMeta",
+        "mangledName": "$s11KochavaMeta0B0C",
+        "moduleName": "KochavaMeta",
+        "objc_name": "KVAMeta",
+        "declAttributes": [
+          "Final",
+          "AccessControl",
+          "ObjC",
+          "RawDocComment"
+        ],
+        "superclassUsr": "c:objc(cs)NSObject",
+        "hasMissingDesignatedInitializers": true,
+        "superclassNames": [
+          "ObjectiveC.NSObject"
+        ],
+        "conformances": [
+          {
+            "kind": "Conformance",
+            "name": "ConfigurableWith",
+            "printedName": "ConfigurableWith",
+            "usr": "s:17KochavaNetworking16ConfigurableWithP",
+            "mangledName": "$s17KochavaNetworking16ConfigurableWithP"
+          },
+          {
+            "kind": "Conformance",
+            "name": "ConfigurableWithWithOptions",
+            "printedName": "ConfigurableWithWithOptions",
+            "usr": "s:17KochavaNetworking016ConfigurableWithD7OptionsP",
+            "mangledName": "$s17KochavaNetworking016ConfigurableWithD7OptionsP"
+          },
+          {
+            "kind": "Conformance",
+            "name": "DecodableFrom",
+            "printedName": "DecodableFrom",
+            "usr": "s:17KochavaNetworking13DecodableFromP",
+            "mangledName": "$s17KochavaNetworking13DecodableFromP"
+          },
+          {
+            "kind": "Conformance",
+            "name": "DecodableFromWithInitializedObject",
+            "printedName": "DecodableFromWithInitializedObject",
+            "usr": "s:17KochavaNetworking34DecodableFromWithInitializedObjectP",
+            "mangledName": "$s17KochavaNetworking34DecodableFromWithInitializedObjectP"
+          },
+          {
+            "kind": "Conformance",
+            "name": "EncodableTo",
+            "printedName": "EncodableTo",
+            "usr": "s:17KochavaNetworking11EncodableToP",
+            "mangledName": "$s17KochavaNetworking11EncodableToP"
+          },
+          {
+            "kind": "Conformance",
+            "name": "Executor",
+            "printedName": "Executor",
+            "usr": "s:17KochavaNetworking8ExecutorP",
+            "mangledName": "$s17KochavaNetworking8ExecutorP"
+          },
+          {
+            "kind": "Conformance",
+            "name": "Invalidatable",
+            "printedName": "Invalidatable",
+            "usr": "s:17KochavaNetworking13InvalidatableP",
+            "mangledName": "$s17KochavaNetworking13InvalidatableP"
+          },
+          {
+            "kind": "Conformance",
+            "name": "InvalidatableWithOptions",
+            "printedName": "InvalidatableWithOptions",
+            "usr": "s:17KochavaNetworking24InvalidatableWithOptionsP",
+            "mangledName": "$s17KochavaNetworking24InvalidatableWithOptionsP"
+          },
+          {
+            "kind": "Conformance",
+            "name": "Keyable",
+            "printedName": "Keyable",
+            "usr": "s:17KochavaNetworking7KeyableP",
+            "mangledName": "$s17KochavaNetworking7KeyableP"
+          },
+          {
+            "kind": "Conformance",
+            "name": "Provider",
+            "printedName": "Provider",
+            "usr": "s:2os6LoggerV17KochavaNetworkingE8ProviderP",
+            "mangledName": "$s2os6LoggerV17KochavaNetworkingE8ProviderP"
+          },
+          {
+            "kind": "Conformance",
+            "name": "RequiredProvider",
+            "printedName": "RequiredProvider",
+            "usr": "s:17KochavaNetworking0B0C16RequiredProviderP",
+            "mangledName": "$s17KochavaNetworking0B0C16RequiredProviderP"
+          },
+          {
+            "kind": "Conformance",
+            "name": "SharedInstanceProvider",
+            "printedName": "SharedInstanceProvider",
+            "usr": "s:17KochavaNetworking22SharedInstanceProviderP",
+            "mangledName": "$s17KochavaNetworking22SharedInstanceProviderP"
+          },
+          {
+            "kind": "Conformance",
+            "name": "Startable",
+            "printedName": "Startable",
+            "usr": "s:17KochavaNetworking9StartableP",
+            "mangledName": "$s17KochavaNetworking9StartableP"
+          },
+          {
+            "kind": "Conformance",
+            "name": "StartableWithOptions",
+            "printedName": "StartableWithOptions",
+            "usr": "s:17KochavaNetworking20StartableWithOptionsP",
+            "mangledName": "$s17KochavaNetworking20StartableWithOptionsP"
+          },
+          {
+            "kind": "Conformance",
+            "name": "Stoppable",
+            "printedName": "Stoppable",
+            "usr": "s:17KochavaNetworking9StoppableP",
+            "mangledName": "$s17KochavaNetworking9StoppableP"
+          },
+          {
+            "kind": "Conformance",
+            "name": "StoppableWithOptions",
+            "printedName": "StoppableWithOptions",
+            "usr": "s:17KochavaNetworking20StoppableWithOptionsP",
+            "mangledName": "$s17KochavaNetworking20StoppableWithOptionsP"
+          },
+          {
+            "kind": "Conformance",
+            "name": "Copyable",
+            "printedName": "Copyable",
+            "usr": "s:s8CopyableP",
+            "mangledName": "$ss8CopyableP"
+          },
+          {
+            "kind": "Conformance",
+            "name": "Escapable",
+            "printedName": "Escapable",
+            "usr": "s:s9EscapableP",
+            "mangledName": "$ss9EscapableP"
+          },
+          {
+            "kind": "Conformance",
+            "name": "Equatable",
+            "printedName": "Equatable",
+            "usr": "s:SQ",
+            "mangledName": "$sSQ"
+          },
+          {
+            "kind": "Conformance",
+            "name": "Hashable",
+            "printedName": "Hashable",
+            "usr": "s:SH",
+            "mangledName": "$sSH"
+          },
+          {
+            "kind": "Conformance",
+            "name": "CVarArg",
+            "printedName": "CVarArg",
+            "usr": "s:s7CVarArgP",
+            "mangledName": "$ss7CVarArgP"
+          },
+          {
+            "kind": "Conformance",
+            "name": "_KeyValueCodingAndObservingPublishing",
+            "printedName": "_KeyValueCodingAndObservingPublishing",
+            "usr": "s:10Foundation37_KeyValueCodingAndObservingPublishingP",
+            "mangledName": "$s10Foundation37_KeyValueCodingAndObservingPublishingP"
+          },
+          {
+            "kind": "Conformance",
+            "name": "_KeyValueCodingAndObserving",
+            "printedName": "_KeyValueCodingAndObserving",
+            "usr": "s:10Foundation27_KeyValueCodingAndObservingP",
+            "mangledName": "$s10Foundation27_KeyValueCodingAndObservingP"
+          },
+          {
+            "kind": "Conformance",
+            "name": "CustomStringConvertible",
+            "printedName": "CustomStringConvertible",
+            "usr": "s:s23CustomStringConvertibleP",
+            "mangledName": "$ss23CustomStringConvertibleP"
+          },
+          {
+            "kind": "Conformance",
+            "name": "CustomDebugStringConvertible",
+            "printedName": "CustomDebugStringConvertible",
+            "usr": "s:s28CustomDebugStringConvertibleP",
+            "mangledName": "$ss28CustomDebugStringConvertibleP"
+          },
+          {
+            "kind": "Conformance",
+            "name": "Typed",
+            "printedName": "Typed",
+            "usr": "s:17KochavaNetworking5TypedP",
+            "mangledName": "$s17KochavaNetworking5TypedP"
+          }
+        ]
+      },
+      {
+        "kind": "Import",
+        "name": "Foundation",
+        "printedName": "Foundation",
+        "declKind": "Import",
+        "moduleName": "KochavaMeta",
+        "declAttributes": [
+          "RawDocComment"
+        ]
+      },
+      {
+        "kind": "Import",
+        "name": "OSLog",
+        "printedName": "OSLog",
+        "declKind": "Import",
+        "moduleName": "KochavaMeta"
+      },
+      {
+        "kind": "Import",
+        "name": "KochavaNetworking",
+        "printedName": "KochavaNetworking",
+        "declKind": "Import",
+        "moduleName": "KochavaMeta"
+      },
+      {
+        "kind": "TypeDecl",
+        "name": "Product",
+        "printedName": "Product",
+        "children": [
+          {
+            "kind": "Var",
+            "name": "shared",
+            "printedName": "shared",
+            "children": [
+              {
+                "kind": "TypeNominal",
+                "name": "Product",
+                "printedName": "KochavaNetworking.Product",
+                "usr": "c:@M@KochavaNetworking@objc(cs)KochavaNetworking_Product"
+              }
+            ],
+            "declKind": "Var",
+            "usr": "c:@M@KochavaMeta@objc(cs)KochavaMeta_Product(cpy)shared",
+            "mangledName": "$s11KochavaMeta7ProductC6shared0A10NetworkingABCvpZ",
+            "moduleName": "KochavaMeta",
+            "static": true,
+            "declAttributes": [
+              "Final",
+              "AccessControl",
+              "ObjC",
+              "RawDocComment"
+            ],
+            "accessors": [
+              {
+                "kind": "Accessor",
+                "name": "Get",
+                "printedName": "Get()",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "Product",
+                    "printedName": "KochavaNetworking.Product",
+                    "usr": "c:@M@KochavaNetworking@objc(cs)KochavaNetworking_Product"
+                  }
+                ],
+                "declKind": "Accessor",
+                "usr": "c:@M@KochavaMeta@objc(cs)KochavaMeta_Product(cm)shared",
+                "mangledName": "$s11KochavaMeta7ProductC6shared0A10NetworkingABCvgZ",
+                "moduleName": "KochavaMeta",
+                "static": true,
+                "declAttributes": [
+                  "Final",
+                  "ObjC"
+                ],
+                "accessorKind": "get"
+              }
+            ]
+          },
+          {
+            "kind": "Var",
+            "name": "sharedInstance",
+            "printedName": "sharedInstance",
+            "children": [
+              {
+                "kind": "TypeNominal",
+                "name": "ProtocolComposition",
+                "printedName": "Any"
+              }
+            ],
+            "declKind": "Var",
+            "usr": "s:11KochavaMeta7ProductC14sharedInstanceypvpZ",
+            "mangledName": "$s11KochavaMeta7ProductC14sharedInstanceypvpZ",
+            "moduleName": "KochavaMeta",
+            "static": true,
+            "declAttributes": [
+              "Final",
+              "AccessControl"
+            ],
+            "accessors": [
+              {
+                "kind": "Accessor",
+                "name": "Get",
+                "printedName": "Get()",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "ProtocolComposition",
+                    "printedName": "Any"
+                  }
+                ],
+                "declKind": "Accessor",
+                "usr": "s:11KochavaMeta7ProductC14sharedInstanceypvgZ",
+                "mangledName": "$s11KochavaMeta7ProductC14sharedInstanceypvgZ",
+                "moduleName": "KochavaMeta",
+                "static": true,
+                "declAttributes": [
+                  "Final"
+                ],
+                "accessorKind": "get"
+              }
+            ]
+          },
+          {
+            "kind": "Var",
+            "name": "logger",
+            "printedName": "logger",
+            "children": [
+              {
+                "kind": "TypeNominal",
+                "name": "Logger",
+                "printedName": "os.Logger",
+                "usr": "s:2os6LoggerV"
+              }
+            ],
+            "declKind": "Var",
+            "usr": "s:11KochavaMeta7ProductC6logger2os6LoggerVvpZ",
+            "mangledName": "$s11KochavaMeta7ProductC6logger2os6LoggerVvpZ",
+            "moduleName": "KochavaMeta",
+            "static": true,
+            "declAttributes": [
+              "HasInitialValue",
+              "Final",
+              "HasStorage",
+              "AccessControl",
+              "RawDocComment"
+            ],
+            "isLet": true,
+            "hasStorage": true,
+            "accessors": [
+              {
+                "kind": "Accessor",
+                "name": "Get",
+                "printedName": "Get()",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "Logger",
+                    "printedName": "os.Logger",
+                    "usr": "s:2os6LoggerV"
+                  }
+                ],
+                "declKind": "Accessor",
+                "usr": "s:11KochavaMeta7ProductC6logger2os6LoggerVvgZ",
+                "mangledName": "$s11KochavaMeta7ProductC6logger2os6LoggerVvgZ",
+                "moduleName": "KochavaMeta",
+                "static": true,
+                "implicit": true,
+                "declAttributes": [
+                  "Final"
+                ],
+                "accessorKind": "get"
+              }
+            ]
+          },
+          {
+            "kind": "Constructor",
+            "name": "init",
+            "printedName": "init()",
+            "children": [
+              {
+                "kind": "TypeNominal",
+                "name": "Product",
+                "printedName": "KochavaMeta.Product",
+                "usr": "c:@M@KochavaMeta@objc(cs)KochavaMeta_Product"
+              }
+            ],
+            "declKind": "Constructor",
+            "usr": "c:@M@KochavaMeta@objc(cs)KochavaMeta_Product(im)init",
+            "mangledName": "$s11KochavaMeta7ProductCACycfc",
+            "moduleName": "KochavaMeta",
+            "overriding": true,
+            "implicit": true,
+            "objc_name": "init",
+            "declAttributes": [
+              "Dynamic",
+              "ObjC",
+              "Override"
+            ],
+            "init_kind": "Designated"
+          }
+        ],
+        "declKind": "Class",
+        "usr": "c:@M@KochavaMeta@objc(cs)KochavaMeta_Product",
+        "mangledName": "$s11KochavaMeta7ProductC",
+        "moduleName": "KochavaMeta",
+        "objc_name": "KochavaMeta_Product",
+        "declAttributes": [
+          "Final",
+          "AccessControl",
+          "ObjC",
+          "RawDocComment"
+        ],
+        "superclassUsr": "c:objc(cs)NSObject",
+        "inheritsConvenienceInitializers": true,
+        "superclassNames": [
+          "ObjectiveC.NSObject"
+        ],
+        "conformances": [
+          {
+            "kind": "Conformance",
+            "name": "Provider",
+            "printedName": "Provider",
+            "usr": "s:2os6LoggerV17KochavaNetworkingE8ProviderP",
+            "mangledName": "$s2os6LoggerV17KochavaNetworkingE8ProviderP"
+          },
+          {
+            "kind": "Conformance",
+            "name": "SharedInstanceProvider",
+            "printedName": "SharedInstanceProvider",
+            "usr": "s:17KochavaNetworking22SharedInstanceProviderP",
+            "mangledName": "$s17KochavaNetworking22SharedInstanceProviderP"
+          },
+          {
+            "kind": "Conformance",
+            "name": "Copyable",
+            "printedName": "Copyable",
+            "usr": "s:s8CopyableP",
+            "mangledName": "$ss8CopyableP"
+          },
+          {
+            "kind": "Conformance",
+            "name": "Escapable",
+            "printedName": "Escapable",
+            "usr": "s:s9EscapableP",
+            "mangledName": "$ss9EscapableP"
+          },
+          {
+            "kind": "Conformance",
+            "name": "Equatable",
+            "printedName": "Equatable",
+            "usr": "s:SQ",
+            "mangledName": "$sSQ"
+          },
+          {
+            "kind": "Conformance",
+            "name": "Hashable",
+            "printedName": "Hashable",
+            "usr": "s:SH",
+            "mangledName": "$sSH"
+          },
+          {
+            "kind": "Conformance",
+            "name": "CVarArg",
+            "printedName": "CVarArg",
+            "usr": "s:s7CVarArgP",
+            "mangledName": "$ss7CVarArgP"
+          },
+          {
+            "kind": "Conformance",
+            "name": "_KeyValueCodingAndObservingPublishing",
+            "printedName": "_KeyValueCodingAndObservingPublishing",
+            "usr": "s:10Foundation37_KeyValueCodingAndObservingPublishingP",
+            "mangledName": "$s10Foundation37_KeyValueCodingAndObservingPublishingP"
+          },
+          {
+            "kind": "Conformance",
+            "name": "_KeyValueCodingAndObserving",
+            "printedName": "_KeyValueCodingAndObserving",
+            "usr": "s:10Foundation27_KeyValueCodingAndObservingP",
+            "mangledName": "$s10Foundation27_KeyValueCodingAndObservingP"
+          },
+          {
+            "kind": "Conformance",
+            "name": "CustomStringConvertible",
+            "printedName": "CustomStringConvertible",
+            "usr": "s:s23CustomStringConvertibleP",
+            "mangledName": "$ss23CustomStringConvertibleP"
+          },
+          {
+            "kind": "Conformance",
+            "name": "CustomDebugStringConvertible",
+            "printedName": "CustomDebugStringConvertible",
+            "usr": "s:s28CustomDebugStringConvertibleP",
+            "mangledName": "$ss28CustomDebugStringConvertibleP"
+          }
+        ]
+      },
+      {
+        "kind": "Import",
+        "name": "Foundation",
+        "printedName": "Foundation",
+        "declKind": "Import",
+        "moduleName": "KochavaMeta",
+        "declAttributes": [
+          "RawDocComment"
+        ]
+      },
+      {
+        "kind": "Import",
+        "name": "OSLog",
+        "printedName": "OSLog",
+        "declKind": "Import",
+        "moduleName": "KochavaMeta"
+      },
+      {
+        "kind": "Import",
+        "name": "KochavaNetworking",
+        "printedName": "KochavaNetworking",
+        "declKind": "Import",
+        "moduleName": "KochavaMeta"
+      }
+    ],
+    "json_format_version": 8
+  },
+  "ConstValues": [
+    {
+      "filePath": "\/Users\/johnbushnell\/Code\/Kochava\/Apple-SwiftPackage-KochavaMeta\/Sources\/KochavaMeta\/Meta.Datapoints.swift",
+      "kind": "StringLiteral",
+      "offset": 6517,
+      "length": 12,
+      "value": "\"datapoints\""
+    },
+    {
+      "filePath": "\/Users\/johnbushnell\/Code\/Kochava\/Apple-SwiftPackage-KochavaMeta\/Sources\/KochavaMeta\/Meta.Datapoints.swift",
+      "kind": "StringLiteral",
+      "offset": 6675,
+      "length": 29,
+      "value": "\"KochavaMeta.Meta.Datapoints\""
+    },
+    {
+      "filePath": "\/Users\/johnbushnell\/Code\/Kochava\/Apple-SwiftPackage-KochavaMeta\/Sources\/KochavaMeta\/Meta.Datapoints.swift",
+      "kind": "StringLiteral",
+      "offset": 10668,
+      "length": 5,
+      "value": "\"api\""
+    },
+    {
+      "filePath": "\/Users\/johnbushnell\/Code\/Kochava\/Apple-SwiftPackage-KochavaMeta\/Sources\/KochavaMeta\/Meta.Datapoints.swift",
+      "kind": "StringLiteral",
+      "offset": 10824,
+      "length": 6,
+      "value": "\"file\""
+    },
+    {
+      "filePath": "\/Users\/johnbushnell\/Code\/Kochava\/Apple-SwiftPackage-KochavaMeta\/Sources\/KochavaMeta\/Meta.Datapoints.swift",
+      "kind": "StringLiteral",
+      "offset": 10987,
+      "length": 6,
+      "value": "\"mock\""
+    },
+    {
+      "filePath": "\/Users\/johnbushnell\/Code\/Kochava\/Apple-SwiftPackage-KochavaMeta\/Sources\/KochavaMeta\/Meta.Datapoints.swift",
+      "kind": "BooleanLiteral",
+      "offset": 11183,
+      "length": 5,
+      "value": "false"
+    },
+    {
+      "filePath": "\/Users\/johnbushnell\/Code\/Kochava\/Apple-SwiftPackage-KochavaMeta\/Sources\/KochavaMeta\/Meta.Datapoints.swift",
+      "kind": "StringLiteral",
+      "offset": 12804,
+      "length": 44,
+      "value": "\"com-facebook-sdk-PersistedAnonymousID.json\""
+    },
+    {
+      "filePath": "\/Users\/johnbushnell\/Code\/Kochava\/Apple-SwiftPackage-KochavaMeta\/Sources\/KochavaMeta\/Meta.Datapoints.swift",
+      "kind": "StringLiteral",
+      "offset": 14181,
+      "length": 37,
+      "value": "\"Meta.Datapoints.anonIDStringAdapter\""
+    },
+    {
+      "filePath": "\/Users\/johnbushnell\/Code\/Kochava\/Apple-SwiftPackage-KochavaMeta\/Sources\/KochavaMeta\/Meta.Datapoints.swift",
+      "kind": "StringLiteral",
+      "offset": 14249,
+      "length": 12,
+      "value": "\"fb_anon_id\""
+    },
+    {
+      "filePath": "\/Users\/johnbushnell\/Code\/Kochava\/Apple-SwiftPackage-KochavaMeta\/Sources\/KochavaMeta\/Meta.Datapoints.swift",
+      "kind": "StringLiteral",
+      "offset": 14304,
+      "length": 19,
+      "value": "\"Meta Anonymous ID\""
+    },
+    {
+      "filePath": "\/Users\/johnbushnell\/Code\/Kochava\/Apple-SwiftPackage-KochavaMeta\/Sources\/KochavaMeta\/Meta.Datapoints.swift",
+      "kind": "Dictionary",
+      "offset": 14392,
+      "length": 300,
+      "value": "[(\"info\", \"The anonymous ID Meta's SDK generates for this install of the app.  Meta uses it to match and deduplicate events it receives from its own SDK and from Kochava.  It is only present when Meta's SDK is integrated into the app and has created it.\")]"
+    },
+    {
+      "filePath": "\/Users\/johnbushnell\/Code\/Kochava\/Apple-SwiftPackage-KochavaMeta\/Sources\/KochavaMeta\/Meta.Datapoints.swift",
+      "kind": "StringLiteral",
+      "offset": 14734,
+      "length": 28,
+      "value": "\"KochavaNetworking.Topic.UI\""
+    },
+    {
+      "filePath": "\/Users\/johnbushnell\/Code\/Kochava\/Apple-SwiftPackage-KochavaMeta\/Sources\/KochavaMeta\/Meta.Datapoints.swift",
+      "kind": "BooleanLiteral",
+      "offset": 14782,
+      "length": 5,
+      "value": "false"
+    },
+    {
+      "filePath": "\/Users\/johnbushnell\/Code\/Kochava\/Apple-SwiftPackage-KochavaMeta\/Sources\/KochavaMeta\/Meta.Datapoints.swift",
+      "kind": "StringLiteral",
+      "offset": 14859,
+      "length": 6,
+      "value": "\"data\""
+    },
+    {
+      "filePath": "\/Users\/johnbushnell\/Code\/Kochava\/Apple-SwiftPackage-KochavaMeta\/Sources\/KochavaMeta\/Meta.Datapoints.swift",
+      "kind": "BooleanLiteral",
+      "offset": 14900,
+      "length": 4,
+      "value": "true"
+    },
+    {
+      "filePath": "\/Users\/johnbushnell\/Code\/Kochava\/Apple-SwiftPackage-KochavaMeta\/Sources\/KochavaMeta\/Meta.Datapoints.swift",
+      "kind": "BooleanLiteral",
+      "offset": 14925,
+      "length": 4,
+      "value": "true"
+    },
+    {
+      "filePath": "\/Users\/johnbushnell\/Code\/Kochava\/Apple-SwiftPackage-KochavaMeta\/Sources\/KochavaMeta\/Meta.Datapoints.swift",
+      "kind": "FloatLiteral",
+      "offset": 14977,
+      "length": 4,
+      "value": "15.0"
+    },
+    {
+      "filePath": "\/Users\/johnbushnell\/Code\/Kochava\/Apple-SwiftPackage-KochavaMeta\/Sources\/KochavaMeta\/Meta.Datapoints.swift",
+      "kind": "StringLiteral",
+      "offset": 15671,
+      "length": 3,
+      "value": "\"s\""
+    },
+    {
+      "filePath": "\/Users\/johnbushnell\/Code\/Kochava\/Apple-SwiftPackage-KochavaMeta\/Sources\/KochavaMeta\/Meta.Datapoints.swift",
+      "kind": "StringLiteral",
+      "offset": 16999,
+      "length": 43,
+      "value": "\"Meta.Datapoints.anonIDMethodStringAdapter\""
+    },
+    {
+      "filePath": "\/Users\/johnbushnell\/Code\/Kochava\/Apple-SwiftPackage-KochavaMeta\/Sources\/KochavaMeta\/Meta.Datapoints.swift",
+      "kind": "StringLiteral",
+      "offset": 17073,
+      "length": 19,
+      "value": "\"fb_anon_id_method\""
+    },
+    {
+      "filePath": "\/Users\/johnbushnell\/Code\/Kochava\/Apple-SwiftPackage-KochavaMeta\/Sources\/KochavaMeta\/Meta.Datapoints.swift",
+      "kind": "StringLiteral",
+      "offset": 17117,
+      "length": 6,
+      "value": "\"data\""
+    },
+    {
+      "filePath": "\/Users\/johnbushnell\/Code\/Kochava\/Apple-SwiftPackage-KochavaMeta\/Sources\/KochavaMeta\/Meta.Datapoints.swift",
+      "kind": "BooleanLiteral",
+      "offset": 17158,
+      "length": 4,
+      "value": "true"
+    },
+    {
+      "filePath": "\/Users\/johnbushnell\/Code\/Kochava\/Apple-SwiftPackage-KochavaMeta\/Sources\/KochavaMeta\/Meta.Datapoints.swift",
+      "kind": "BooleanLiteral",
+      "offset": 17183,
+      "length": 4,
+      "value": "true"
+    },
+    {
+      "filePath": "\/Users\/johnbushnell\/Code\/Kochava\/Apple-SwiftPackage-KochavaMeta\/Sources\/KochavaMeta\/Meta.Datapoints.swift",
+      "kind": "FloatLiteral",
+      "offset": 17235,
+      "length": 4,
+      "value": "15.0"
+    },
+    {
+      "filePath": "\/Users\/johnbushnell\/Code\/Kochava\/Apple-SwiftPackage-KochavaMeta\/Sources\/KochavaMeta\/Meta.Datapoints.swift",
+      "kind": "BooleanLiteral",
+      "offset": 18480,
+      "length": 5,
+      "value": "false"
+    },
+    {
+      "filePath": "\/Users\/johnbushnell\/Code\/Kochava\/Apple-SwiftPackage-KochavaMeta\/Sources\/KochavaMeta\/AppEvents.swift",
+      "kind": "StringLiteral",
+      "offset": 3021,
+      "length": 23,
+      "value": "\"KochavaMeta.AppEvents\""
+    },
+    {
+      "filePath": "\/Users\/johnbushnell\/Code\/Kochava\/Apple-SwiftPackage-KochavaMeta\/Sources\/KochavaMeta\/AppEvents.swift",
+      "kind": "StringLiteral",
+      "offset": 4520,
+      "length": 16,
+      "value": "\"FBSDKAppEvents\""
+    },
+    {
+      "filePath": "\/Users\/johnbushnell\/Code\/Kochava\/Apple-SwiftPackage-KochavaMeta\/Sources\/KochavaMeta\/AppEvents.swift",
+      "kind": "StringLiteral",
+      "offset": 4595,
+      "length": 8,
+      "value": "\"shared\""
+    },
+    {
+      "filePath": "\/Users\/johnbushnell\/Code\/Kochava\/Apple-SwiftPackage-KochavaMeta\/Sources\/KochavaMeta\/AppEvents.swift",
+      "kind": "StringLiteral",
+      "offset": 4668,
+      "length": 13,
+      "value": "\"anonymousID\""
+    },
+    {
+      "filePath": "\/Users\/johnbushnell\/Code\/Kochava\/Apple-SwiftPackage-KochavaMeta\/Sources\/KochavaMeta\/Meta.swift",
+      "kind": "BooleanLiteral",
+      "offset": 1940,
+      "length": 4,
+      "value": "true"
+    },
+    {
+      "filePath": "\/Users\/johnbushnell\/Code\/Kochava\/Apple-SwiftPackage-KochavaMeta\/Sources\/KochavaMeta\/Meta.swift",
+      "kind": "BooleanLiteral",
+      "offset": 4147,
+      "length": 5,
+      "value": "false"
+    },
+    {
+      "filePath": "\/Users\/johnbushnell\/Code\/Kochava\/Apple-SwiftPackage-KochavaMeta\/Sources\/KochavaMeta\/Meta.swift",
+      "kind": "BooleanLiteral",
+      "offset": 22376,
+      "length": 5,
+      "value": "false"
+    },
+    {
+      "filePath": "\/Users\/johnbushnell\/Code\/Kochava\/Apple-SwiftPackage-KochavaMeta\/Sources\/KochavaMeta\/Meta.swift",
+      "kind": "StringLiteral",
+      "offset": 30239,
+      "length": 6,
+      "value": "\"meta\""
+    },
+    {
+      "filePath": "\/Users\/johnbushnell\/Code\/Kochava\/Apple-SwiftPackage-KochavaMeta\/Sources\/KochavaMeta\/Meta.swift",
+      "kind": "StringLiteral",
+      "offset": 30634,
+      "length": 46,
+      "value": "\"; instanceIdentifier = \""
+    },
+    {
+      "filePath": "\/Users\/johnbushnell\/Code\/Kochava\/Apple-SwiftPackage-KochavaMeta\/Sources\/KochavaMeta\/Meta.swift",
+      "kind": "StringLiteral",
+      "offset": 30679,
+      "length": 1,
+      "value": "\"\""
+    },
+    {
+      "filePath": "\/Users\/johnbushnell\/Code\/Kochava\/Apple-SwiftPackage-KochavaMeta\/Sources\/KochavaMeta\/Meta.swift",
+      "kind": "StringLiteral",
+      "offset": 30905,
+      "length": 45,
+      "value": "\"; storageIdentifier = \""
+    },
+    {
+      "filePath": "\/Users\/johnbushnell\/Code\/Kochava\/Apple-SwiftPackage-KochavaMeta\/Sources\/KochavaMeta\/Meta.swift",
+      "kind": "StringLiteral",
+      "offset": 30949,
+      "length": 1,
+      "value": "\"\""
+    },
+    {
+      "filePath": "\/Users\/johnbushnell\/Code\/Kochava\/Apple-SwiftPackage-KochavaMeta\/Sources\/KochavaMeta\/Meta.swift",
+      "kind": "StringLiteral",
+      "offset": 30965,
+      "length": 2,
+      "value": "\"\""
+    },
+    {
+      "filePath": "\/Users\/johnbushnell\/Code\/Kochava\/Apple-SwiftPackage-KochavaMeta\/Sources\/KochavaMeta\/Meta.swift",
+      "kind": "StringLiteral",
+      "offset": 31002,
+      "length": 121,
+      "value": "\"<\""
+    },
+    {
+      "filePath": "\/Users\/johnbushnell\/Code\/Kochava\/Apple-SwiftPackage-KochavaMeta\/Sources\/KochavaMeta\/Meta.swift",
+      "kind": "StringLiteral",
+      "offset": 31016,
+      "length": 1,
+      "value": "\": \""
+    },
+    {
+      "filePath": "\/Users\/johnbushnell\/Code\/Kochava\/Apple-SwiftPackage-KochavaMeta\/Sources\/KochavaMeta\/Meta.swift",
+      "kind": "StringLiteral",
+      "offset": 31060,
+      "length": 1,
+      "value": "\"\""
+    },
+    {
+      "filePath": "\/Users\/johnbushnell\/Code\/Kochava\/Apple-SwiftPackage-KochavaMeta\/Sources\/KochavaMeta\/Meta.swift",
+      "kind": "StringLiteral",
+      "offset": 31091,
+      "length": 1,
+      "value": "\"\""
+    },
+    {
+      "filePath": "\/Users\/johnbushnell\/Code\/Kochava\/Apple-SwiftPackage-KochavaMeta\/Sources\/KochavaMeta\/Meta.swift",
+      "kind": "StringLiteral",
+      "offset": 31121,
+      "length": 1,
+      "value": "\">\""
+    },
+    {
+      "filePath": "\/Users\/johnbushnell\/Code\/Kochava\/Apple-SwiftPackage-KochavaMeta\/Sources\/KochavaMeta\/Meta.swift",
+      "kind": "StringLiteral",
+      "offset": 31275,
+      "length": 18,
+      "value": "\"KochavaMeta.Meta\""
+    },
+    {
+      "filePath": "\/Users\/johnbushnell\/Code\/Kochava\/Apple-SwiftPackage-KochavaMeta\/Sources\/KochavaMeta\/Meta.swift",
+      "kind": "StringLiteral",
+      "offset": 31779,
+      "length": 27,
+      "value": "\"Meta.executionTokenString\""
+    },
+    {
+      "filePath": "\/Users\/johnbushnell\/Code\/Kochava\/Apple-SwiftPackage-KochavaMeta\/Sources\/KochavaMeta\/Meta.swift",
+      "kind": "BooleanLiteral",
+      "offset": 37097,
+      "length": 5,
+      "value": "false"
+    },
+    {
+      "filePath": "\/Users\/johnbushnell\/Code\/Kochava\/Apple-SwiftPackage-KochavaMeta\/Sources\/KochavaMeta\/Meta.swift",
+      "kind": "BooleanLiteral",
+      "offset": 37199,
+      "length": 4,
+      "value": "true"
+    },
+    {
+      "filePath": "\/Users\/johnbushnell\/Code\/Kochava\/Apple-SwiftPackage-KochavaMeta\/Sources\/KochavaMeta\/Meta.swift",
+      "kind": "StringLiteral",
+      "offset": 37251,
+      "length": 33,
+      "value": "\"Meta.Config.retrieveTransaction\""
+    },
+    {
+      "filePath": "\/Users\/johnbushnell\/Code\/Kochava\/Apple-SwiftPackage-KochavaMeta\/Sources\/KochavaMeta\/Meta.swift",
+      "kind": "StringLiteral",
+      "offset": 37386,
+      "length": 37,
+      "value": "\"Meta.Networking.Config.retrieveTask\""
+    },
+    {
+      "filePath": "\/Users\/johnbushnell\/Code\/Kochava\/Apple-SwiftPackage-KochavaMeta\/Sources\/KochavaMeta\/Meta.swift",
+      "kind": "StringLiteral",
+      "offset": 37702,
+      "length": 16,
+      "value": "\"baseIdentifier\""
+    },
+    {
+      "filePath": "\/Users\/johnbushnell\/Code\/Kochava\/Apple-SwiftPackage-KochavaMeta\/Sources\/KochavaMeta\/Meta.swift",
+      "kind": "StringLiteral",
+      "offset": 37720,
+      "length": 39,
+      "value": "\"Networking.Config.retrieveTransaction\""
+    },
+    {
+      "filePath": "\/Users\/johnbushnell\/Code\/Kochava\/Apple-SwiftPackage-KochavaMeta\/Sources\/KochavaMeta\/Meta.swift",
+      "kind": "StringLiteral",
+      "offset": 37781,
+      "length": 12,
+      "value": "\"identifier\""
+    },
+    {
+      "filePath": "\/Users\/johnbushnell\/Code\/Kochava\/Apple-SwiftPackage-KochavaMeta\/Sources\/KochavaMeta\/Meta.swift",
+      "kind": "StringLiteral",
+      "offset": 37795,
+      "length": 33,
+      "value": "\"Meta.Config.retrieveTransaction\""
+    },
+    {
+      "filePath": "\/Users\/johnbushnell\/Code\/Kochava\/Apple-SwiftPackage-KochavaMeta\/Sources\/KochavaMeta\/Meta.swift",
+      "kind": "StringLiteral",
+      "offset": 38798,
+      "length": 14,
+      "value": "\"Meta.adapter\""
+    },
+    {
+      "filePath": "\/Users\/johnbushnell\/Code\/Kochava\/Apple-SwiftPackage-KochavaMeta\/Sources\/KochavaMeta\/Meta.swift",
+      "kind": "StringLiteral",
+      "offset": 38843,
+      "length": 6,
+      "value": "\"meta\""
+    },
+    {
+      "filePath": "\/Users\/johnbushnell\/Code\/Kochava\/Apple-SwiftPackage-KochavaMeta\/Sources\/KochavaMeta\/Meta.swift",
+      "kind": "BooleanLiteral",
+      "offset": 38956,
+      "length": 4,
+      "value": "true"
+    },
+    {
+      "filePath": "\/Users\/johnbushnell\/Code\/Kochava\/Apple-SwiftPackage-KochavaMeta\/Sources\/KochavaMeta\/Meta.swift",
+      "kind": "BooleanLiteral",
+      "offset": 39005,
+      "length": 4,
+      "value": "true"
+    },
+    {
+      "filePath": "\/Users\/johnbushnell\/Code\/Kochava\/Apple-SwiftPackage-KochavaMeta\/Sources\/KochavaMeta\/Meta.swift",
+      "kind": "FloatLiteral",
+      "offset": 39050,
+      "length": 4,
+      "value": "0.25"
+    },
+    {
+      "filePath": "\/Users\/johnbushnell\/Code\/Kochava\/Apple-SwiftPackage-KochavaMeta\/Sources\/KochavaMeta\/Meta.swift",
+      "kind": "BooleanLiteral",
+      "offset": 39108,
+      "length": 5,
+      "value": "false"
+    },
+    {
+      "filePath": "\/Users\/johnbushnell\/Code\/Kochava\/Apple-SwiftPackage-KochavaMeta\/Sources\/KochavaMeta\/Meta.swift",
+      "kind": "Array",
+      "offset": 40431,
+      "length": 2,
+      "value": "[]"
+    },
+    {
+      "filePath": "\/Users\/johnbushnell\/Code\/Kochava\/Apple-SwiftPackage-KochavaMeta\/Sources\/KochavaMeta\/Meta.swift",
+      "kind": "BooleanLiteral",
+      "offset": 41924,
+      "length": 5,
+      "value": "false"
+    },
+    {
+      "filePath": "\/Users\/johnbushnell\/Code\/Kochava\/Apple-SwiftPackage-KochavaMeta\/Sources\/KochavaMeta\/Meta.swift",
+      "kind": "BooleanLiteral",
+      "offset": 44396,
+      "length": 4,
+      "value": "true"
+    },
+    {
+      "filePath": "\/Users\/johnbushnell\/Code\/Kochava\/Apple-SwiftPackage-KochavaMeta\/Sources\/KochavaMeta\/Product.swift",
+      "kind": "StringLiteral",
+      "offset": 2068,
+      "length": 6,
+      "value": "\"Meta\""
+    },
+    {
+      "filePath": "\/Users\/johnbushnell\/Code\/Kochava\/Apple-SwiftPackage-KochavaMeta\/Sources\/KochavaMeta\/Product.swift",
+      "kind": "StringLiteral",
+      "offset": 2114,
+      "length": 9,
+      "value": "\"Kochava\""
+    },
+    {
+      "filePath": "\/Users\/johnbushnell\/Code\/Kochava\/Apple-SwiftPackage-KochavaMeta\/Sources\/KochavaMeta\/Product.swift",
+      "kind": "StringLiteral",
+      "offset": 2164,
+      "length": 25,
+      "value": "\"com.kochava.KochavaMeta\""
+    },
+    {
+      "filePath": "\/Users\/johnbushnell\/Code\/Kochava\/Apple-SwiftPackage-KochavaMeta\/Sources\/KochavaMeta\/Product.swift",
+      "kind": "StringLiteral",
+      "offset": 2224,
+      "length": 12,
+      "value": "\"Apple.Meta\""
+    },
+    {
+      "filePath": "\/Users\/johnbushnell\/Code\/Kochava\/Apple-SwiftPackage-KochavaMeta\/Sources\/KochavaMeta\/Product.swift",
+      "kind": "StringLiteral",
+      "offset": 2273,
+      "length": 8,
+      "value": "\"11.1.0\""
+    },
+    {
+      "filePath": "\/Users\/johnbushnell\/Code\/Kochava\/Apple-SwiftPackage-KochavaMeta\/Sources\/KochavaMeta\/Product.swift",
+      "kind": "StringLiteral",
+      "offset": 2321,
+      "length": 4,
+      "value": "\"10\""
+    },
+    {
+      "filePath": "\/Users\/johnbushnell\/Code\/Kochava\/Apple-SwiftPackage-KochavaMeta\/Sources\/KochavaMeta\/Product.swift",
+      "kind": "StringLiteral",
+      "offset": 2483,
+      "length": 20,
+      "value": "\"KVABuildDateString\""
+    },
+    {
+      "filePath": "\/Users\/johnbushnell\/Code\/Kochava\/Apple-SwiftPackage-KochavaMeta\/Sources\/KochavaMeta\/Product.swift",
+      "kind": "Array",
+      "offset": 2640,
+      "length": 4,
+      "value": "[43]"
+    },
+    {
+      "filePath": "\/Users\/johnbushnell\/Code\/Kochava\/Apple-SwiftPackage-KochavaMeta\/Sources\/KochavaMeta\/Product.swift",
+      "kind": "StringLiteral",
+      "offset": 3283,
+      "length": 13,
+      "value": "\"Measurement\""
+    },
+    {
+      "filePath": "\/Users\/johnbushnell\/Code\/Kochava\/Apple-SwiftPackage-KochavaMeta\/Sources\/KochavaMeta\/Product.swift",
+      "kind": "BooleanLiteral",
+      "offset": 3357,
+      "length": 4,
+      "value": "true"
+    },
+    {
+      "filePath": "\/Users\/johnbushnell\/Code\/Kochava\/Apple-SwiftPackage-KochavaMeta\/Sources\/KochavaMeta\/Product.swift",
+      "kind": "BooleanLiteral",
+      "offset": 3420,
+      "length": 4,
+      "value": "true"
+    },
+    {
+      "filePath": "\/Users\/johnbushnell\/Code\/Kochava\/Apple-SwiftPackage-KochavaMeta\/Sources\/KochavaMeta\/Product.swift",
+      "kind": "StringLiteral",
+      "offset": 3575,
+      "length": 6,
+      "value": "\"Meta\""
+    },
+    {
+      "filePath": "\/Users\/johnbushnell\/Code\/Kochava\/Apple-SwiftPackage-KochavaMeta\/Sources\/KochavaMeta\/Product.swift",
+      "kind": "StringLiteral",
+      "offset": 3975,
+      "length": 32,
+      "value": "\"KochavaMeasurement.Measurement\""
+    },
+    {
+      "filePath": "\/Users\/johnbushnell\/Code\/Kochava\/Apple-SwiftPackage-KochavaMeta\/Sources\/KochavaMeta\/Product.swift",
+      "kind": "BooleanLiteral",
+      "offset": 4091,
+      "length": 4,
+      "value": "true"
+    },
+    {
+      "filePath": "\/Users\/johnbushnell\/Code\/Kochava\/Apple-SwiftPackage-KochavaMeta\/Sources\/KochavaMeta\/Product.swift",
+      "kind": "BooleanLiteral",
+      "offset": 4172,
+      "length": 4,
+      "value": "true"
+    },
+    {
+      "filePath": "\/Users\/johnbushnell\/Code\/Kochava\/Apple-SwiftPackage-KochavaMeta\/Sources\/KochavaMeta\/Product.swift",
+      "kind": "BooleanLiteral",
+      "offset": 4245,
+      "length": 4,
+      "value": "true"
+    },
+    {
+      "filePath": "\/Users\/johnbushnell\/Code\/Kochava\/Apple-SwiftPackage-KochavaMeta\/Sources\/KochavaMeta\/Product.swift",
+      "kind": "BooleanLiteral",
+      "offset": 4317,
+      "length": 4,
+      "value": "true"
+    },
+    {
+      "filePath": "\/Users\/johnbushnell\/Code\/Kochava\/Apple-SwiftPackage-KochavaMeta\/Sources\/KochavaMeta\/Product.swift",
+      "kind": "BooleanLiteral",
+      "offset": 4395,
+      "length": 4,
+      "value": "true"
+    },
+    {
+      "filePath": "\/Users\/johnbushnell\/Code\/Kochava\/Apple-SwiftPackage-KochavaMeta\/Sources\/KochavaMeta\/Product.swift",
+      "kind": "StringLiteral",
+      "offset": 4613,
+      "length": 18,
+      "value": "\"KochavaMeta.Meta\""
+    },
+    {
+      "filePath": "\/Users\/johnbushnell\/Code\/Kochava\/Apple-SwiftPackage-KochavaMeta\/Sources\/KochavaMeta\/Product.swift",
+      "kind": "BooleanLiteral",
+      "offset": 4707,
+      "length": 4,
+      "value": "true"
+    },
+    {
+      "filePath": "\/Users\/johnbushnell\/Code\/Kochava\/Apple-SwiftPackage-KochavaMeta\/Sources\/KochavaMeta\/Product.swift",
+      "kind": "BooleanLiteral",
+      "offset": 4772,
+      "length": 4,
+      "value": "true"
+    },
+    {
+      "filePath": "\/Users\/johnbushnell\/Code\/Kochava\/Apple-SwiftPackage-KochavaMeta\/Sources\/KochavaMeta\/Product.swift",
+      "kind": "BooleanLiteral",
+      "offset": 5415,
+      "length": 5,
+      "value": "false"
+    },
+    {
+      "filePath": "\/Users\/johnbushnell\/Code\/Kochava\/Apple-SwiftPackage-KochavaMeta\/Sources\/KochavaMeta\/Product.swift",
+      "kind": "BooleanLiteral",
+      "offset": 5593,
+      "length": 5,
+      "value": "false"
+    },
+    {
+      "filePath": "\/Users\/johnbushnell\/Code\/Kochava\/Apple-SwiftPackage-KochavaMeta\/Sources\/KochavaMeta\/Product.swift",
+      "kind": "BooleanLiteral",
+      "offset": 5643,
+      "length": 4,
+      "value": "true"
+    },
+    {
+      "filePath": "\/Users\/johnbushnell\/Code\/Kochava\/Apple-SwiftPackage-KochavaMeta\/Sources\/KochavaMeta\/Product.swift",
+      "kind": "BooleanLiteral",
+      "offset": 5736,
+      "length": 4,
+      "value": "true"
+    },
+    {
+      "filePath": "\/Users\/johnbushnell\/Code\/Kochava\/Apple-SwiftPackage-KochavaMeta\/Sources\/KochavaMeta\/Product.swift",
+      "kind": "Dictionary",
+      "offset": 6044,
+      "length": 3,
+      "value": "[]"
+    },
+    {
+      "filePath": "\/Users\/johnbushnell\/Code\/Kochava\/Apple-SwiftPackage-KochavaMeta\/Sources\/KochavaMeta\/Product.swift",
+      "kind": "StringLiteral",
+      "offset": 6100,
+      "length": 29,
+      "value": "\"didInvalidateSharedMetaBool\""
+    },
+    {
+      "filePath": "\/Users\/johnbushnell\/Code\/Kochava\/Apple-SwiftPackage-KochavaMeta\/Sources\/KochavaMeta\/Product.swift",
+      "kind": "BooleanLiteral",
+      "offset": 6133,
+      "length": 4,
+      "value": "true"
+    },
+    {
+      "filePath": "\/Users\/johnbushnell\/Code\/Kochava\/Apple-SwiftPackage-KochavaMeta\/Sources\/KochavaMeta\/Product.swift",
+      "kind": "StringLiteral",
+      "offset": 6878,
+      "length": 21,
+      "value": "\"KochavaMeta.Product\""
+    },
+    {
+      "filePath": "\/Users\/johnbushnell\/Code\/Kochava\/Apple-SwiftPackage-KochavaMeta\/Sources\/KochavaMeta\/Product.swift",
+      "kind": "StringLiteral",
+      "offset": 7207,
+      "length": 35,
+      "value": "\"Meta.Product.executionTokenString\""
+    },
+    {
+      "filePath": "\/Users\/johnbushnell\/Code\/Kochava\/Apple-SwiftPackage-KochavaMeta\/Sources\/KochavaMeta\/Meta.General.swift",
+      "kind": "StringLiteral",
+      "offset": 6173,
+      "length": 9,
+      "value": "\"general\""
+    },
+    {
+      "filePath": "\/Users\/johnbushnell\/Code\/Kochava\/Apple-SwiftPackage-KochavaMeta\/Sources\/KochavaMeta\/Meta.General.swift",
+      "kind": "StringLiteral",
+      "offset": 6328,
+      "length": 26,
+      "value": "\"KochavaMeta.Meta.General\""
+    },
+    {
+      "filePath": "\/Users\/johnbushnell\/Code\/Kochava\/Apple-SwiftPackage-KochavaMeta\/Sources\/KochavaMeta\/Meta.General.swift",
+      "kind": "StringLiteral",
+      "offset": 9325,
+      "length": 40,
+      "value": "\"Meta.General.sharedInstanceBoolAdapter\""
+    },
+    {
+      "filePath": "\/Users\/johnbushnell\/Code\/Kochava\/Apple-SwiftPackage-KochavaMeta\/Sources\/KochavaMeta\/Meta.General.swift",
+      "kind": "StringLiteral",
+      "offset": 9396,
+      "length": 17,
+      "value": "\"shared_instance\""
+    },
+    {
+      "filePath": "\/Users\/johnbushnell\/Code\/Kochava\/Apple-SwiftPackage-KochavaMeta\/Sources\/KochavaMeta\/Meta.General.swift",
+      "kind": "BooleanLiteral",
+      "offset": 9447,
+      "length": 4,
+      "value": "true"
+    },
+    {
+      "filePath": "\/Users\/johnbushnell\/Code\/Kochava\/Apple-SwiftPackage-KochavaMeta\/Sources\/KochavaMeta\/Meta.General.swift",
+      "kind": "StringLiteral",
+      "offset": 10158,
+      "length": 39,
+      "value": "\"Meta.General.storageIdentifierAdapter\""
+    },
+    {
+      "filePath": "\/Users\/johnbushnell\/Code\/Kochava\/Apple-SwiftPackage-KochavaMeta\/Sources\/KochavaMeta\/Meta.General.swift",
+      "kind": "StringLiteral",
+      "offset": 10228,
+      "length": 12,
+      "value": "\"storage_id\""
+    },
+    {
+      "filePath": "\/Users\/johnbushnell\/Code\/Kochava\/Apple-SwiftPackage-KochavaMeta\/Sources\/KochavaMeta\/Meta.General.swift",
+      "kind": "BooleanLiteral",
+      "offset": 11405,
+      "length": 5,
+      "value": "false"
+    },
+    {
+      "filePath": "\/Users\/johnbushnell\/Code\/Kochava\/Apple-SwiftPackage-KochavaMeta\/Sources\/KochavaMeta\/Meta.General.swift",
+      "kind": "BooleanLiteral",
+      "offset": 11578,
+      "length": 5,
+      "value": "false"
+    },
+    {
+      "filePath": "\/Users\/johnbushnell\/Code\/Kochava\/Apple-SwiftPackage-KochavaMeta\/Sources\/KochavaMeta\/Meta.General.swift",
+      "kind": "BooleanLiteral",
+      "offset": 11730,
+      "length": 5,
+      "value": "false"
+    }
+  ]
+}

@@ -1,0 +1,11 @@
+framework module KochavaMeta {
+  umbrella header "KochavaMeta.h"
+  export *
+
+  module * { export * }
+}
+
+module KochavaMeta.Swift {
+  header "KochavaMeta-Swift.h"
+  requires objc
+}
